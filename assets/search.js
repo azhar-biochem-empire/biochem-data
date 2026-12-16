@@ -145,4 +145,14 @@
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { open(q); });
     else open(q);
   }
+
+  /* Back button: use browser history when the visitor came from this site,
+     otherwise follow the parent-page link in the href. */
+  [].slice.call(document.querySelectorAll('[data-back]')).forEach(function (el) {
+    el.addEventListener('click', function (e) {
+      var ref = document.referrer || '';
+      var fromHere = ref && ref.indexOf(location.origin) === 0;
+      if (fromHere && history.length > 1) { e.preventDefault(); history.back(); }
+    });
+  });
 })();
