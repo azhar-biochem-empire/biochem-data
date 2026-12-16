@@ -1,6 +1,6 @@
 /* BioChem Data - tiny service worker: installable app, offline shell.
    HTML is network-first so a deploy shows up immediately; assets are cached. */
-var CACHE = 'biochem-data-v5';
+var CACHE = 'biochem-data-v6';
 var SHELL = ['./index.html', './assets/site.css', './assets/search.js', './assets/search-index.json',
              './manifest.json', './favicon.png',
              './assets/icons/icon-192.png', './assets/icons/icon-512.png'];
