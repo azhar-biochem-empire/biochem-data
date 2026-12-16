@@ -1,289 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Biochemistry 1 - BioChem Data</title>
-    <style>
-      body {
-    margin: 0;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-image: linear-gradient(rgba(11, 26, 36, 0.85), rgba(11, 26, 36, 0.85)), url('bg-biochem.jpg');
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-    color: #ffffff;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 20px;
-    box-sizing: border-box;
-}
-
-        .back-btn {
-            text-decoration: none;
-            color: #00e5ff;
-            font-size: 1.1rem;
-            font-weight: 600;
-            margin-bottom: 15px;
-            transition: color 0.2s ease;
-            align-self: flex-start;
-            max-width: 500px;
-            width: 100%;
-        }
-
-        .back-btn:hover {
-            color: #ffffff;
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 25px;
-            width: 100%;
-            max-width: 500px;
-        }
-
-        h1 {
-            font-size: 2.3rem;
-            margin: 10px 0;
-            color: #00e5ff; 
-        }
-
-        .main-container {
-            width: 100%;
-            max-width: 500px;
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-        }
-
-        .category-btn {
-            background-color: #132d3e;
-            border: 1px solid #1e4560;
-            border-radius: 10px;
-            padding: 15px;
-            font-size: 1.15rem;
-            font-weight: 600;
-            color: #ffffff;
-            cursor: pointer;
-            text-align: left;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            width: 100%;
-            box-sizing: border-box;
-            transition: all 0.2s ease;
-        }
-
-        .category-btn:hover {
-            background-color: #1a3e56;
-            border-color: #00e5ff;
-        }
-
-        .content-panel {
-            display: none;
-            background-color: #08131a;
-            border: 1px dashed #1e4560;
-            border-radius: 10px;
-            padding: 15px;
-            margin-top: -5px;
-            flex-direction: column;
-            gap: 15px;
-        }
-
-        .course-part {
-            background: rgba(255, 255, 255, 0.02);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 8px;
-            padding: 12px;
-        }
-
-        .course-title {
-            font-size: 1.1rem;
-            color: #ffd54f; 
-            margin: 0 0 10px 0;
-            font-weight: bold;
-            border-bottom: 1px solid rgba(255, 213, 79, 0.2);
-            padding-bottom: 5px;
-        }
-
-        .files-list {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        /* كرت المحاضرة المعدل ليحتوي على النص والأزرار بشكل متناسق */
-        .file-item {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            background: rgba(255, 255, 255, 0.03);
-            padding: 12px;
-            border-radius: 6px;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-        }
-
-        .file-name {
-            font-size: 1rem;
-            color: #e0e0e0;
-            font-weight: 500;
-        }
-
-        /* حاوية الأزرار الثنائية */
-        .btn-group {
-            display: flex;
-            gap: 8px;
-            justify-content: flex-end;
-        }
-
-        .action-btn {
-            text-decoration: none;
-            padding: 6px 14px;
-            border-radius: 4px;
-            font-weight: bold;
-            font-size: 0.8rem;
-            transition: all 0.2s;
-            text-align: center;
-            flex: 1; /* لتوزيع الأزرار بالتساوي على الشاشات الصغيرة */
-            max-width: 100px;
-        }
-
-        /* زر العرض باللون اللبني الشفاف */
-        .view-btn {
-            background-color: transparent;
-            color: #00e5ff;
-            border: 1px solid #00e5ff;
-        }
-
-        .view-btn:hover {
-            background-color: rgba(0, 229, 255, 0.1);
-            color: #ffffff;
-        }
-
-        /* زر التنزيل باللون اللبني المصمت */
-        .down-btn {
-            background-color: #00e5ff;
-            color: #0b1a24;
-            border: 1px solid #00e5ff;
-        }
-
-        .down-btn:hover {
-            background-color: #ffffff;
-            border-color: #ffffff;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biochemistry 1 - BioChem Data</title>
+<meta name="description" content="Biochemistry 1 - course material, Second Year · First Semester.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-
-    <a href="second-year.html" class="back-btn">← Second Year</a>
-
-    <header>
-        <h1>🧬 Biochemistry 1</h1>
-    </header>
-
-    <div class="main-container">
-
-        <button class="category-btn" onclick="togglePanel('lectures-panel')">📚 Lectures</button>
-        <div id="lectures-panel" class="content-panel">
-            
-            <div class="course-part">
-                <div class="course-title">🧪 Carbohydrates Course</div>
-                <div class="files-list">
-                    
-                    <div class="file-item">
-                        <span class="file-name">📖 Carbohydrates Book</span>
-                        <div class="btn-group">
-                            <a href="materials/second-year/first-semester/biochemistry-1/lectures/carbohydrates book for 2nd Y bioch  stud..pdf" class="action-btn view-btn" target="_blank">View</a>
-                            <a href="materials/second-year/first-semester/biochemistry-1/lectures/carbohydrates book for 2nd Y bioch  stud..pdf" class="action-btn down-btn" download>Download</a>
-                        </div>
-                    </div>
-
-                    <div class="file-item">
-                        <span class="file-name">📄 Hetero Lecture</span>
-                        <div class="btn-group">
-                            <a href="lecture 9 hetero.pdf" class="action-btn view-btn" target="_blank">View</a>
-                            <a href="lecture 9 hetero.pdf" class="action-btn down-btn" download>Download</a>
-                        </div>
-                    </div>
-
-                    <div class="file-item">
-                        <span class="file-name">📝 Scan Notes</span>
-                        <div class="btn-group">
-                            <a href="Scan.pdf" class="action-btn view-btn" target="_blank">View</a>
-                            <a href="Scan.pdf" class="action-btn down-btn" download>Download</a>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-
-            <div class="course-part">
-                <div class="course-title">🧈 Lipids Course</div>
-                <div class="files-list">
-                    
-                    <div class="file-item">
-                        <span class="file-name">📄 Lipid Physiologic Importance</span>
-                        <div class="btn-group">
-                            <a href="materials/second-year/first-semester/biochemistry-1/lectures/Lipid_physiologic_importance.pdf" class="action-btn view-btn" target="_blank">View</a>
-                            <a href="materials/second-year/first-semester/biochemistry-1/lectures/Lipid_physiologic_importance.pdf" class="action-btn down-btn" download>Download</a>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-
-        </div>
-
-        <button class="category-btn" onclick="togglePanel('summaries-panel')">📝 Summaries</button>
-        <div id="summaries-panel" class="content-panel">
-            <div class="files-list">
-                <div class="file-item">
-                    <span class="file-name">No summaries added yet.</span>
-                </div>
-            </div>
-        </div>
-
-        <button class="category-btn" onclick="togglePanel('practical-panel')">🔬 Practical</button>
-        <div id="practical-panel" class="content-panel">
-            <div class="files-list">
-                <div class="file-item">
-                    <span class="file-name">No practical files added yet.</span>
-                </div>
-            </div>
-        </div>
-
-        <button class="category-btn" onclick="togglePanel('exams-panel')">📄 Exams</button>
-        <div id="exams-panel" class="content-panel">
-            <div class="files-list">
-                <div class="file-item">
-                    <span class="file-name">No exams added yet.</span>
-                </div>
-            </div>
-        </div>
-
-        <button class="category-btn" onclick="togglePanel('videos-panel')">🎬 Videos</button>
-        <div id="videos-panel" class="content-panel">
-            <div class="files-list">
-                <div class="file-item">
-                    <span class="file-name">No videos linked yet.</span>
-                </div>
-            </div>
-        </div>
-
-    </div>
-
-    <script>
-        function togglePanel(panelId) {
-            var panel = document.getElementById(panelId);
-            if (panel.style.display === "flex") {
-                panel.style.display = "none";
-            } else {
-                panel.style.display = "flex";
-            }
-        }
-    </script>
-
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html"><span class="brand-mark"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.1"/><ellipse cx="12" cy="12" rx="9" ry="4"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(120 12 12)"/></svg></span><span>BioChem Data</span></a>
+    <nav class="topnav"><a href="second-year.html" aria-current="page">Year 2</a><a href="third-year.html">Year 3</a><a href="fourth-year.html">Year 4</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<nav class="crumbs"><a href="second-year.html">Second Year</a><span class="sep">/</span><span>Biochemistry 1</span></nav><section class="hero">
+  <h1>Biochemistry 1</h1>
+  <p class="lede">Carbohydrates, lipids and heteropolysaccharides.</p>
+  <div class="chips"><span class="chip">5 of 5 files</span><span class="chip chip--gold">Second Year · First Semester</span></div>
+</section><div class="panel">
+  <details class="section" open>
+    <summary class="section-head"><span class="section-title">Lectures</span><span class="section-meta">4 files</span></summary>
+    <ul class="file-list">
+      <li class="file-row">
+        <span class="file-type" data-type="PDF">PDF</span>
+        <span class="file-body"><span class="file-name" title="carbohydrates book for 2nd Y bioch  stud..pdf">Carbohydrates book</span><span class="file-meta">Book &middot; 2.1 MB</span></span>
+        <span class="file-actions">
+          <a class="btn btn-ghost" href="materials/second-year/first-semester/biochemistry-1/lectures/carbohydrates%20book%20for%202nd%20Y%20bioch%20%20stud..pdf" target="_blank" rel="noopener">View</a>
+          <a class="btn btn-solid" href="materials/second-year/first-semester/biochemistry-1/lectures/carbohydrates%20book%20for%202nd%20Y%20bioch%20%20stud..pdf" download>Download</a>
+        </span>
+      </li>      <li class="file-row">
+        <span class="file-type" data-type="PDF">PDF</span>
+        <span class="file-body"><span class="file-name" title="Hetero poly saccharides.pdf">Heteropolysaccharides</span><span class="file-meta">Lecture &middot; 150 KB</span></span>
+        <span class="file-actions">
+          <a class="btn btn-ghost" href="materials/second-year/first-semester/biochemistry-1/lectures/Hetero%20poly%20saccharides.pdf" target="_blank" rel="noopener">View</a>
+          <a class="btn btn-solid" href="materials/second-year/first-semester/biochemistry-1/lectures/Hetero%20poly%20saccharides.pdf" download>Download</a>
+        </span>
+      </li>      <li class="file-row">
+        <span class="file-type" data-type="PDF">PDF</span>
+        <span class="file-body"><span class="file-name" title="lecture 9 hetero.pdf">Lecture 9 – heteropolysaccharides</span><span class="file-meta">Lecture &middot; 1.7 MB</span></span>
+        <span class="file-actions">
+          <a class="btn btn-ghost" href="materials/second-year/first-semester/biochemistry-1/lectures/lecture%209%20hetero.pdf" target="_blank" rel="noopener">View</a>
+          <a class="btn btn-solid" href="materials/second-year/first-semester/biochemistry-1/lectures/lecture%209%20hetero.pdf" download>Download</a>
+        </span>
+      </li>      <li class="file-row">
+        <span class="file-type" data-type="PDF">PDF</span>
+        <span class="file-body"><span class="file-name" title="Lipid_physiologic_importance.pdf">Lipids – physiological importance</span><span class="file-meta">Lecture &middot; 1.4 MB</span></span>
+        <span class="file-actions">
+          <a class="btn btn-ghost" href="materials/second-year/first-semester/biochemistry-1/lectures/Lipid_physiologic_importance.pdf" target="_blank" rel="noopener">View</a>
+          <a class="btn btn-solid" href="materials/second-year/first-semester/biochemistry-1/lectures/Lipid_physiologic_importance.pdf" download>Download</a>
+        </span>
+      </li>
+    </ul>
+  </details>
+  <details class="section" open>
+    <summary class="section-head"><span class="section-title">Exams</span><span class="section-meta">1 file</span></summary>
+    <ul class="file-list">
+      <li class="file-row">
+        <span class="file-type" data-type="PDF">PDF</span>
+        <span class="file-body"><span class="file-name" title="General Biochemistry 1 exams.pdf">General Biochemistry 1 – exams</span><span class="file-meta">Past exams &middot; 3.7 MB</span></span>
+        <span class="file-actions">
+          <a class="btn btn-ghost" href="materials/second-year/first-semester/biochemistry-1/exams/General%20Biochemistry%201%20exams.pdf" target="_blank" rel="noopener">View</a>
+          <a class="btn btn-solid" href="materials/second-year/first-semester/biochemistry-1/exams/General%20Biochemistry%201%20exams.pdf" download>Download</a>
+        </span>
+      </li>
+    </ul>
+  </details>
+</div>
+<p class="lede" style="margin-top:22px;font-size:.8rem">Files open in the browser or download straight from this page. Sections marked <span class="pill">Pending</span> are listed on the course outline but not uploaded yet.</p>
+</main>
+<footer class="site-footer">
+  BioChem Data &middot; Biochemistry Department, Al-Azhar University &middot; Cairo<br>
+  <a href="index.html">Home</a> &middot; <a href="second-year.html">Second Year</a> &middot; <a href="third-year.html">Third Year</a> &middot; <a href="fourth-year.html">Fourth Year</a>
+</footer>
 </body>
 </html>
