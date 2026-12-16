@@ -76,19 +76,21 @@ body{
   animation:drift 46s var(--ease) infinite alternate;
 }
 @keyframes drift{
-  0%{transform:translate3d(0,0,0) scale(1)}
-  50%{transform:translate3d(-3%,2.5%,0) scale(1.08)}
-  100%{transform:translate3d(3%,-2%,0) scale(1.03)}
+  /* translate only: a scaling layer this large makes the browser re-rasterise
+     the whole gradient on every frame, which pegs a phone GPU */
+  0%{transform:translate3d(0,0,0)}
+  50%{transform:translate3d(-3%,2.5%,0)}
+  100%{transform:translate3d(3%,-2%,0)}
 }
-body::after{
+.atmosphere::after{
   content:"";
-  position:fixed;
+  position:absolute;
   inset:0;
-  z-index:-1;
   pointer-events:none;
   opacity:.5;
   background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='160' height='160' filter='url(%23n)' opacity='.045'/></svg>");
-  mix-blend-mode:overlay;
+  /* static and unblended: a blend mode over the whole viewport makes the
+     browser re-composite every scroll frame, which some phones cannot do */
 }
 
 ::selection{background:rgba(201,162,39,.30);color:#fff}
@@ -728,8 +730,13 @@ a:hover{color:var(--gold-100)}
   .file-row{animation:rise .6s var(--ease-out) both}
 }
 
-/* cross-document view transitions (Chrome, Edge, Safari 18+) */
-@view-transition{navigation:auto}
+/* cross-document view transitions (Chrome, Edge, Safari 18+).
+   Only on a pointer-driven wide screen: on a phone a transition that is slow
+   to settle leaves the old snapshot over the page, which reads as a frozen
+   page. */
+@media (min-width:1025px) and (hover:hover){
+  @view-transition{navigation:auto}
+}
 ::view-transition-old(root){animation:fade .22s var(--ease) both reverse}
 ::view-transition-new(root){animation:fade .34s var(--ease-out) both}
 ::view-transition-group(hero){animation-duration:.5s;animation-timing-function:var(--ease-out)}
@@ -823,4 +830,28 @@ body{overscroll-behavior-y:none}
 .back:active{transform:scale(.97)}
 @media (max-width:720px){
   .back{min-height:44px;padding:12px 20px 12px 15px;font-size:.6rem}
+}
+
+/* --- light path for phones and touch devices ----------------------------
+   Reported as a page that renders and then will not scroll on some phones.
+   Everything here is a cheaper equivalent of a surface that costs more than
+   it shows on a phone GPU; the look is the same to the eye. Wide screens with
+   a pointer keep the full treatment. */
+@media (max-width:1024px), (hover:none){
+  /* auroras keep their colours, they stop drifting */
+  .atmosphere::before{animation:none}
+  /* blur-behind: the browser re-blurs the backdrop of every such surface on
+     each scroll frame */
+  .topbar,.chip,.subject-card,.panel,
+  .search-dialog::backdrop{backdrop-filter:none;-webkit-backdrop-filter:none}
+  /* the sticky bar leaned on that blur to hide what passed behind it */
+  .topbar{background:linear-gradient(180deg,rgba(4,6,10,.97),rgba(4,6,10,.88) 76%,rgba(4,6,10,.62))}
+  /* a soft gradient, blurred again: invisible on a small screen */
+  .hero::before{filter:none}
+  /* a big drop-shadow under gradient-clipped text is a full-surface filter */
+  .hero h1{filter:none}
+  /* nothing waits for an entrance animation: content is painted at once */
+  .hero,.hero h1,.block,.panel,.empty,.card-grid > *,.file-row{animation:none}
+  /* balancing a paragraph costs layout passes; the column is narrow anyway */
+  .lede{text-wrap:normal}
 }
