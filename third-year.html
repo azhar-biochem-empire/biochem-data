@@ -1,249 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Third Year - Biochemistry Department</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg-dark: #0b1325;
-            --btn-bg: rgba(15, 30, 50, 0.75);
-            --btn-border: rgba(56, 189, 248, 0.25);
-            --btn-hover-border: #38bdf8;
-            --accent-glow: rgba(56, 189, 248, 0.4);
-            --alert-bg: rgba(139, 0, 0, 0.55);
-            --alert-border: #ff4d4d;
-            --text-gold: #fbbf24;
-            --text-white: #f8fafc;
-            --sub-text: #94a3b8;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Poppins', sans-serif;
-        }
-
-        body {
-            background-color: var(--bg-dark);
-            background-image: 
-                radial-gradient(circle at 50% 30%, rgba(20, 45, 85, 0.7) 0%, rgba(11, 19, 37, 0.95) 100%),
-                url('https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?q=80&w=1920');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-            color: var(--text-white);
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 3rem 1rem;
-            position: relative;
-        }
-
-        .home-btn {
-            position: absolute;
-            top: 20px;
-            left: 20px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            padding: 0.6rem 1.2rem;
-            background: rgba(15, 30, 50, 0.85);
-            border: 1px solid var(--btn-border);
-            border-radius: 50px;
-            color: var(--text-white);
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 600;
-            backdrop-filter: blur(10px);
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-            z-index: 10;
-        }
-
-        .home-btn:hover {
-            border-color: var(--btn-hover-border);
-            background: rgba(56, 189, 248, 0.2);
-            box-shadow: 0 0 15px var(--accent-glow);
-            transform: translateY(-2px);
-        }
-
-        .portal-container {
-            width: 100%;
-            max-width: 680px;
-            text-align: center;
-            backdrop-filter: blur(8px);
-            padding: 2.5rem 1.5rem;
-            border-radius: 20px;
-            background: rgba(11, 19, 37, 0.45);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
-            margin-top: 1.5rem;
-        }
-
-        .main-title {
-            font-size: 2.3rem;
-            font-weight: 800;
-            color: #38bdf8;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 12px;
-            text-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
-        }
-
-        .subtitle {
-            font-size: 0.95rem;
-            color: var(--sub-text);
-            margin-bottom: 2.5rem;
-            letter-spacing: 1px;
-        }
-
-        .semester-title {
-            font-size: 1.4rem;
-            font-weight: 700;
-            color: var(--text-gold);
-            margin: 1.8rem 0 1.2rem;
-            position: relative;
-            display: inline-block;
-            padding: 0 15px;
-        }
-
-        .semester-title::before, .semester-title::after {
-            content: '';
-            position: absolute;
-            top: 50%;
-            width: 50px;
-            height: 2px;
-            background: linear-gradient(90deg, transparent, var(--text-gold));
-        }
-
-        .semester-title::before { right: 100%; }
-        .semester-title::after { left: 100%; background: linear-gradient(270deg, transparent, var(--text-gold)); }
-
-        .buttons-list {
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-        }
-
-        .nav-btn {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            width: 100%;
-            padding: 0.9rem 1.2rem;
-            background: var(--btn-bg);
-            border: 1.5px solid var(--btn-border);
-            border-radius: 12px;
-            color: var(--text-white);
-            text-decoration: none;
-            backdrop-filter: blur(10px);
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .btn-title {
-            font-size: 1.05rem;
-            font-weight: 700;
-        }
-
-        .btn-subtitle {
-            font-size: 0.78rem;
-            color: var(--sub-text);
-            margin-top: 3px;
-            font-weight: 400;
-        }
-
-        .nav-btn:hover {
-            border-color: var(--btn-hover-border);
-            transform: translateY(-3px) scale(1.01);
-            box-shadow: 0 8px 25px var(--accent-glow);
-            background: rgba(20, 45, 75, 0.85);
-        }
-
-        .nav-btn:hover .btn-subtitle {
-            color: #e2e8f0;
-        }
-
-        .nav-btn.alert-btn {
-            background: var(--alert-bg);
-            border-color: var(--alert-border);
-            color: #ffffff;
-            font-weight: 700;
-            padding: 1rem 1.5rem;
-        }
-
-        .nav-btn.alert-btn:hover {
-            background: rgba(185, 28, 28, 0.85);
-            border-color: #ff6b6b;
-            box-shadow: 0 8px 25px rgba(239, 68, 68, 0.5);
-        }
-
-        @media (max-width: 480px) {
-            .home-btn { top: 12px; left: 12px; padding: 0.4rem 0.9rem; font-size: 0.8rem; }
-            .main-title { font-size: 1.8rem; }
-            .portal-container { padding: 1.5rem 1rem; }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Third Year - BioChem Data</title>
+<meta name="description" content="Course material for Biochemistry students at Al-Azhar University, Cairo.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html"><span class="brand-mark"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.1"/><ellipse cx="12" cy="12" rx="9" ry="4"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(120 12 12)"/></svg></span><span>BioChem Data</span></a>
+    <nav class="topnav"><a href="second-year.html">Year 2</a><a href="third-year.html" aria-current="page">Year 3</a><a href="fourth-year.html">Year 4</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<nav class="crumbs"><span>Third Year</span></nav><section class="hero">
+  <h1>Third Year</h1>
+  <p class="lede">The five first-semester subjects, each with its lectures, books, question banks and exams.</p>
+  <div class="chips"><span class="chip">115 files</span><span class="chip">5 subjects</span><span class="chip chip--gold">Al-Azhar University · Cairo</span></div>
+</section>
+<section class="block">
+  <h2 class="block-title">First Semester</h2>
+  <div class="card-grid">
+    <a class="subject-card subject-card--exam" href="exams.html">
+      <span class="subject-card-top"><span class="subject-icon"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span><span class="subject-count">all subjects</span></span>
+      <span class="subject-name">Exams &amp; Revisions</span>
+      <span class="subject-sub">Every third-year exam in one page</span>
+    </a>
+    <a class="cover-card" href="analytical-biochem.html">
+      <img src="assets/img/subjects/analytical-biochemistry.png" alt="" loading="lazy">
+      <span class="cover-kicker">Biochem 361</span>
+      <span class="cover-name">Analytical Biochemistry</span>
+      <span class="cover-sub">Nucleotides, instrumental analysis, protein metabolism and quality control. · 22 files</span>
+    </a>
+    <a class="cover-card" href="computer-science.html">
+      
+      <span class="cover-kicker">Computer Science 300</span>
+      <span class="cover-name">Computer Science</span>
+      <span class="cover-sub">Number systems, computer architecture and networks. · 16 files</span>
+    </a>
+    <a class="cover-card" href="inorganic-chemistry.html">
+      <img src="assets/img/subjects/inorganic-chemistry.png" alt="" loading="lazy">
+      <span class="cover-kicker">Inorg. Chem 374</span>
+      <span class="cover-name">Inorganic Chemistry</span>
+      <span class="cover-sub">Coordination chemistry, IR/UV, NMR and mass spectrometry. · 17 files</span>
+    </a>
+    <a class="cover-card" href="microbial-biotech.html">
+      <img src="assets/img/subjects/microbial-biotechnology.png" alt="" loading="lazy">
+      <span class="cover-kicker">Microbial Biotech 329</span>
+      <span class="cover-name">Microbial Biotechnology</span>
+      <span class="cover-sub">Upstream, downstream, enzymology and genetic engineering. · 33 files</span>
+    </a>
+    <a class="cover-card" href="protein-metabolism.html">
+      <img src="assets/img/subjects/metabolism.png" alt="" loading="lazy">
+      <span class="cover-kicker">Biochem 366 + 367</span>
+      <span class="cover-name">Metabolism</span>
+      <span class="cover-sub">Carbohydrates, lipids, minerals and tissue chemistry. · 27 files</span>
+    </a>
+  </div>
+</section>
 
-<a href="index.html" class="home-btn">
-    <span>🏠</span> Home
-</a>
-
-<div class="portal-container">
-    <h1 class="main-title">🧬 Third Year 📂</h1>
-    <p class="subtitle">Al-Azhar University - Cairo</p>
-
-    <div class="semester-title">First Semester</div>
-    
-    <div class="buttons-list">
-        <a href="exams.html" class="nav-btn alert-btn">
-            <span class="btn-title">📜 EXAMS & REVISIONS 📜</span>
-        </a>
-
-        <a href="protein-metabolism.html" class="nav-btn">
-            <span class="btn-title">Metabolism (ك ح 366+367)</span>
-            <span class="btn-subtitle">Carbohydrates | Lipids | Minerals | Tissue Chemistry</span>
-        </a>
-
-        <a href="analytical-biochem.html" class="nav-btn">
-            <span class="btn-title">Analytical Biochemistry (ك ح 361)</span>
-            <span class="btn-subtitle">أ.د. أحمد طلعت | Dr. Mohamed El-Qady | Dr. Amr Yehia| Dr. El-Maghawry Hegazy</span>
-        </a>
-
-        <a href="computer-science.html" class="nav-btn">
-            <span class="btn-title">Computer Science (ح س 300)</span>
-            <span class="btn-subtitle">Dr. Mahmoud Said</span>
-        </a>
-
-        <a href="inorganic-chemistry.html" class="nav-btn">
-            <span class="btn-title">Inorganic Chemistry (ك ح 374)</span>
-            <span class="btn-subtitle">Prof.Dr. Badr Awwad | Prof.Dr. Saleh El-Desouky | Prof.Dr. Ahmed Al-Imam | Prof.Dr. Hosny Anwar</span>
-        </a>
-
-        <a href="microbial-biotech.html" class="nav-btn">
-            <span class="btn-title">Microbial Biotechnology (م 329)</span>
-            <span class="btn-subtitle">Prof.Dr. Mohamed Ali Abdel-Rahman |Dr. Mohamed Talaat | Dr. Abdel-Rahman Mosaad |   Dr. Mahmoud Hindi</span>
-        </a>
-    </div>
-
-    <div class="semester-title">Second Semester</div>
-
-    <div class="buttons-list">
-        <a href="#" class="nav-btn">
-            <span class="btn-title">Coming Soon...</span>
-        </a>
+<section class="block">
+  <h2 class="block-title">Second Semester</h2>
+  <div class="card-grid">
+    <div class="subject-card subject-card--soon">
+      <span class="subject-card-top"><span class="subject-icon"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10M7 21h10M8 3c0 4 3 5 4 6 1-1 4-2 4-6M8 21c0-4 3-5 4-6 1 1 4 2 4 6"/></svg></span><span class="subject-count">soon</span></span>
+      <span class="subject-name">Second Semester</span>
+      <span class="subject-sub">Not uploaded yet.</span>
     </div>
 </div>
+</section>
 
+</main>
+<footer class="site-footer">
+  BioChem Data &middot; Biochemistry Department, Al-Azhar University &middot; Cairo<br>
+  <a href="index.html">Home</a> &middot; <a href="second-year.html">Second Year</a> &middot; <a href="third-year.html">Third Year</a> &middot; <a href="fourth-year.html">Fourth Year</a>
+</footer>
 </body>
 </html>

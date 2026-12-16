@@ -1,59 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="favicon.png">
-    <title>Quran - BioChem Data</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #05140e 0%, #0d2e20 50%, #154530 100%);
-            background-attachment: fixed;
-            color: #ffffff;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding: 20px;
-            box-sizing: border-box;
-        }
-        .back-btn { text-decoration: none; color: #00e5ff; font-size: 1.1rem; font-weight: 600; margin-bottom: 15px; align-self: flex-start; max-width: 500px; width: 100%; }
-        header { text-align: center; margin-bottom: 25px; width: 100%; max-width: 500px; }
-        h1 { font-size: 2.1rem; color: #00e5ff; }
-        .main-container { width: 100%; max-width: 500px; display: flex; flex-direction: column; gap: 15px; }
-        .category-btn { background-color: #0f2d21; border: 1px solid #164733; border-radius: 10px; padding: 15px; font-size: 1.15rem; font-weight: 600; color: #ffffff; cursor: pointer; text-align: left; display: flex; align-items: center; gap: 10px; width: 100%; box-sizing: border-box; }
-        .content-panel { display: none; background-color: #061710; border: 1px dashed #164733; border-radius: 10px; padding: 15px; flex-direction: column; gap: 15px; }
-        .file-item { display: flex; flex-direction: column; gap: 10px; background: rgba(255, 255, 255, 0.03); padding: 12px; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.05); }
-        .file-name { font-size: 1rem; color: #e0e0e0; }
-        .btn-group { display: flex; gap: 8px; justify-content: flex-end; }
-        .action-btn { text-decoration: none; padding: 6px 14px; border-radius: 4px; font-weight: bold; font-size: 0.8rem; text-align: center; flex: 1; max-width: 100px; }
-        .view-btn { background-color: transparent; color: #00e5ff; border: 1px solid #00e5ff; }
-        .down-btn { background-color: #00e5ff; color: #0b1a24; border: 1px solid #00e5ff; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quran - BioChem Data</title>
+<meta name="description" content="Quran - course material, Second Year · Second Semester.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-    <a href="second-year.html" class="back-btn">← Second Year</a>
-    <header><h1>📖 القرآن الكريم</h1></header>
-    <div class="main-container">
-        <button class="category-btn" onclick="togglePanel('quran-panel')">🕌 ملفات الحفظ والضبط</button>
-        <div id="quran-panel" class="content-panel" style="display: flex;">
-        <div class="file-item">
-        <span class="file-name">📄 المواضع المشهورة وأوائل السور والأرباع</span>
-        <div class="btn-group">
-        <a href="📄 المواضع المشهورة وأوائل السور والأرباع.pdf" class="action-btn view-btn" target="_blank">View</a>
-        <a href="📄 المواضع المشهورة وأوائل السور والأرباع.pdf" class="action-btn down-btn" download>Download</a></div>
-        <div class="file-item">
-        <span class="file-name">مواضع الإمتحان للقرآن الكريم الفرقه الثانيه</span>
-        <div class="btn-group">
-        <a href="مواضع الإمتحان للقرآن الكريم الفرقه الثانيه.pdf" class="action-btn view-btn" target="_blank">View</a>
-        <a href="مواضع الإمتحان للقرآن الكريم الفرقه الثانيه.pdf" class="action-btn down-btn" download>Download</a></div>
-    <script>
-        function togglePanel(panelId) {
-            var panel = document.getElementById(panelId);
-            panel.style.display = (panel.style.display === "none" || panel.style.display === "") ? "flex" : "none";
-        }
-    </script>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html"><span class="brand-mark"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.1"/><ellipse cx="12" cy="12" rx="9" ry="4"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(120 12 12)"/></svg></span><span>BioChem Data</span></a>
+    <nav class="topnav"><a href="second-year.html" aria-current="page">Year 2</a><a href="third-year.html">Year 3</a><a href="fourth-year.html">Year 4</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<nav class="crumbs"><a href="second-year.html">Second Year</a><span class="sep">/</span><span>Quran</span></nav><section class="hero">
+  <h1>Quran</h1>
+  <p class="lede">Memorisation map and exam positions for the second year.</p>
+  <div class="chips"><span class="chip">2 of 2 files</span><span class="chip chip--gold">Second Year · Second Semester</span></div>
+</section><div class="panel">
+  <details class="section" open>
+    <summary class="section-head"><span class="section-title">Files</span><span class="section-meta">2 files</span></summary>
+    <ul class="file-list">
+      <li class="file-row">
+        <span class="file-type" data-type="PDF">PDF</span>
+        <span class="file-body"><span class="file-name" title="مواضع الإمتحان للقرآن الكريم الفرقه الثانيه.pdf">Quran exam positions – second year</span><span class="file-meta">Exam positions &middot; 846 KB</span></span>
+        <span class="file-actions">
+          <a class="btn btn-ghost" href="materials/second-year/second-semester/quran/files/%D9%85%D9%88%D8%A7%D8%B6%D8%B9%20%D8%A7%D9%84%D8%A5%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D9%84%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20%D8%A7%D9%84%D9%81%D8%B1%D9%82%D9%87%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D9%87.pdf" target="_blank" rel="noopener">View</a>
+          <a class="btn btn-solid" href="materials/second-year/second-semester/quran/files/%D9%85%D9%88%D8%A7%D8%B6%D8%B9%20%D8%A7%D9%84%D8%A5%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D9%84%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20%D8%A7%D9%84%D9%81%D8%B1%D9%82%D9%87%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D9%87.pdf" download>Download</a>
+        </span>
+      </li>      <li class="file-row">
+        <span class="file-type" data-type="PDF">PDF</span>
+        <span class="file-body"><span class="file-name" title="📄 المواضع المشهورة وأوائل السور والأرباع.pdf">Famous passages, surah openings and quarters</span><span class="file-meta">Reference &middot; 970 KB</span></span>
+        <span class="file-actions">
+          <a class="btn btn-ghost" href="materials/second-year/second-semester/quran/files/%F0%9F%93%84%20%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B6%D8%B9%20%D8%A7%D9%84%D9%85%D8%B4%D9%87%D9%88%D8%B1%D8%A9%20%D9%88%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%A7%D9%84%D8%B3%D9%88%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%A7%D8%B9.pdf" target="_blank" rel="noopener">View</a>
+          <a class="btn btn-solid" href="materials/second-year/second-semester/quran/files/%F0%9F%93%84%20%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B6%D8%B9%20%D8%A7%D9%84%D9%85%D8%B4%D9%87%D9%88%D8%B1%D8%A9%20%D9%88%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%A7%D9%84%D8%B3%D9%88%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%A7%D8%B9.pdf" download>Download</a>
+        </span>
+      </li>
+    </ul>
+  </details>
+</div>
+<p class="lede" style="margin-top:22px;font-size:.8rem">Files open in the browser or download straight from this page. Sections marked <span class="pill">Pending</span> are listed on the course outline but not uploaded yet.</p>
+</main>
+<footer class="site-footer">
+  BioChem Data &middot; Biochemistry Department, Al-Azhar University &middot; Cairo<br>
+  <a href="index.html">Home</a> &middot; <a href="second-year.html">Second Year</a> &middot; <a href="third-year.html">Third Year</a> &middot; <a href="fourth-year.html">Fourth Year</a>
+</footer>
 </body>
 </html>

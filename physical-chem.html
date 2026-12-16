@@ -1,68 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="favicon.png">
-    <title>Physical Chemistry - BioChem Data</title>
-    <style>
-        body {
-            margin: 0; font-family: 'Segoe UI', sans-serif;
-            background: linear-gradient(135deg, #07131a 0%, #102e3c 50%, #1a4256 100%);
-            background-attachment: fixed; color: #ffffff; min-height: 100vh;
-            display: flex; flex-direction: column; align-items: center; padding: 20px; box-sizing: border-box;
-        }
-        .back-btn { text-decoration: none; color: #00e5ff; font-size: 1.1rem; font-weight: 600; margin-bottom: 15px; align-self: flex-start; max-width: 500px; width: 100%; }
-        header { text-align: center; margin-bottom: 25px; width: 100%; max-width: 500px; }
-        h1 { font-size: 2rem; color: #00e5ff; }
-        .main-container { width: 100%; max-width: 500px; display: flex; flex-direction: column; gap: 15px; }
-        .category-btn { background-color: #102e3c; border: 1px solid #1a4256; border-radius: 10px; padding: 15px; font-size: 1.15rem; font-weight: 600; color: #ffffff; cursor: pointer; text-align: left; display: flex; align-items: center; gap: 10px; width: 100%; box-sizing: border-box; }
-        .content-panel { display: none; background-color: #08161f; border: 1px dashed #1a4256; border-radius: 10px; padding: 15px; flex-direction: column; gap: 15px; }
-        .sub-title { font-size: 1rem; color: #ffd54f; margin: 8px 0 5px 0; font-weight: bold; border-bottom: 1px solid rgba(255,213,79,0.2); padding-bottom: 3px;}
-        .file-item { display: flex; flex-direction: column; gap: 10px; background: rgba(255, 255, 255, 0.03); padding: 12px; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.05); }
-        .file-name { font-size: 0.95rem; color: #e0e0e0; }
-        .btn-group { display: flex; gap: 8px; justify-content: flex-end; }
-        .action-btn { text-decoration: none; padding: 5px 12px; border-radius: 4px; font-weight: bold; font-size: 0.75rem; text-align: center; flex: 1; max-width: 90px; }
-        .view-btn { background-color: transparent; color: #00e5ff; border: 1px solid #00e5ff; }
-        .down-btn { background-color: #00e5ff; color: #0b1a24; border: 1px solid #00e5ff; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physical Chemistry - BioChem Data</title>
+<meta name="description" content="Physical Chemistry - course material, Second Year · Second Semester.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-    <a href="second-year.html" class="back-btn">← Second Year</a>
-    <header><h1>📊 Physical Chemistry</h1></header>
-    <div class="main-container">
-        
-        <button class="category-btn" onclick="togglePanel('theory-panel')">📚 Lectures </button>
-        <div id="theory-panel" class="content-panel">
-            
-            <div class="sub-title">👨‍🏫 د. حسن شحاتة</div>
-            <div class="file-item"><span class="file-name">📝 ملفات تبييض الدكتور حسن شحاتة</span><div class="btn-group"><a href="phy-hassan-shahat.pdf" class="action-btn view-btn" target="_blank">View</a><a href="phy-hassan-shahat.pdf" class="action-btn down-btn" download>Download</a></div></div>
-
-            <div class="sub-title">👨‍🏫 د. عبدالعليم سليمان</div>
-            <div class="file-item"><span class="file-name">📖 كتاب وتبييض د. عبدالعليم سليمان</span><div class="btn-group"><a href="phy-abdelalim.pdf" class="action-btn view-btn" target="_blank">View</a><a href="phy-abdelalim.pdf" class="action-btn down-btn" download>Download</a></div></div>
-
-            <div class="sub-title">👨‍🏫 د. عبدالله عبدالوهاب</div>
-            <div class="file-item"><span class="file-name">📄 ملف البلازما (Plasma)</span><div class="btn-group"><a href="phy-plasma.pdf" class="action-btn view-btn" target="_blank">View</a><a href="phy-plasma.pdf" class="action-btn down-btn" download>Download</a></div></div>
-            <div class="file-item"><span class="file-name">📄 النظرية الحركية (Kinetic Theory)</span><div class="btn-group"><a href="phy-kinetic.pdf" class="action-btn view-btn" target="_blank">View</a><a href="phy-kinetic.pdf" class="action-btn down-btn" download>Download</a></div></div>
-
-            <div class="sub-title">👨‍🏫 د. زينهم الباهي</div>
-            <div class="file-item"><span class="file-name">📄 ملف الفيزرول (Physrol)</span><div class="btn-group"><a href="phy-physrol.pdf" class="action-btn view-btn" target="_blank">View</a><a href="phy-physrol.pdf" class="action-btn down-btn" download>Download</a></div></div>
-
-        </div>
-
-        <button class="category-btn" onclick="togglePanel('practical-panel')">🔬 Practical (العملي)</button>
-        <div id="practical-panel" class="content-panel">
-            <div class="sub-title">🧪 تبييض السكاشن والشيت</div>
-            <div class="file-item"><span class="file-name">📝 تبييضات سكاشن الفيزيائية كاملة</span><div class="btn-group"><a href="phy-sections.pdf" class="action-btn view-btn" target="_blank">View</a><a href="phy-sections.pdf" class="action-btn down-btn" download>Download</a></div></div>
-            <div class="file-item"><span class="file-name">📝 شيت مادة الكيمياء الفيزيائية</span><div class="btn-group"><a href="phy-sheet.pdf" class="action-btn view-btn" target="_blank">View</a><a href="phy-sheet.pdf" class="action-btn down-btn" download>Download</a></div></div>
-        </div>
-
-    </div>
-    <script>
-        function togglePanel(panelId) {
-            var panel = document.getElementById(panelId);
-            panel.style.display = (panel.style.display === "none" || panel.style.display === "") ? "flex" : "none";
-        }
-    </script>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html"><span class="brand-mark"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.1"/><ellipse cx="12" cy="12" rx="9" ry="4"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(120 12 12)"/></svg></span><span>BioChem Data</span></a>
+    <nav class="topnav"><a href="second-year.html" aria-current="page">Year 2</a><a href="third-year.html">Year 3</a><a href="fourth-year.html">Year 4</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<nav class="crumbs"><a href="second-year.html">Second Year</a><span class="sep">/</span><span>Physical Chemistry</span></nav><section class="hero">
+  <h1>Physical Chemistry</h1>
+  <p class="lede">Lectures, sections and sheets.</p>
+  <div class="chips"><span class="chip">0 of 7 files</span><span class="chip chip--gold">Second Year · Second Semester</span></div>
+</section><div class="panel">
+  <details class="section" open>
+    <summary class="section-head"><span class="section-title">Lectures</span><span class="section-meta">0 files</span></summary>
+    <ul class="file-list">
+      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Dr. Hassan Shahat – lectures</span><span class="file-meta">Lecture &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Dr. Abdel-Alim Soliman – lectures</span><span class="file-meta">Lecture &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Plasma</span><span class="file-meta">Lecture &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Kinetic theory</span><span class="file-meta">Lecture &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Physiology</span><span class="file-meta">Lecture &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>
+    </ul>
+  </details>
+  <details class="section" open>
+    <summary class="section-head"><span class="section-title">Practical</span><span class="section-meta">0 files</span></summary>
+    <ul class="file-list">
+      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Sections</span><span class="file-meta">Sections &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Sheet</span><span class="file-meta">Sheet &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>
+    </ul>
+  </details>
+</div>
+<p class="lede" style="margin-top:22px;font-size:.8rem">Files open in the browser or download straight from this page. Sections marked <span class="pill">Pending</span> are listed on the course outline but not uploaded yet.</p>
+</main>
+<footer class="site-footer">
+  BioChem Data &middot; Biochemistry Department, Al-Azhar University &middot; Cairo<br>
+  <a href="index.html">Home</a> &middot; <a href="second-year.html">Second Year</a> &middot; <a href="third-year.html">Third Year</a> &middot; <a href="fourth-year.html">Fourth Year</a>
+</footer>
 </body>
 </html>

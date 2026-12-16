@@ -1,89 +1,123 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="favicon.png">
-    <title>Organic Chemistry - BioChem Data</title>
-    <style>
-        body {
-            margin: 0; font-family: 'Segoe UI', sans-serif;
-            background: linear-gradient(135deg, #150824 0%, #281242 50%, #3b1d5c 100%);
-            background-attachment: fixed; color: #ffffff; min-height: 100vh;
-            display: flex; flex-direction: column; align-items: center; padding: 20px; box-sizing: border-box;
-        }
-        .back-btn { text-decoration: none; color: #00e5ff; font-size: 1.1rem; font-weight: 600; margin-bottom: 15px; align-self: flex-start; max-width: 500px; width: 100%; }
-        header { text-align: center; margin-bottom: 25px; width: 100%; max-width: 500px; }
-        h1 { font-size: 2rem; color: #d500f9; }
-        .main-container { width: 100%; max-width: 500px; display: flex; flex-direction: column; gap: 15px; }
-        .category-btn { background-color: #281242; border: 1px solid #3b1d5c; border-radius: 10px; padding: 15px; font-size: 1.15rem; font-weight: 600; color: #ffffff; cursor: pointer; text-align: left; display: flex; align-items: center; gap: 10px; width: 100%; box-sizing: border-box; }
-        .content-panel { display: none; background-color: #11051e; border: 1px dashed #3b1d5c; border-radius: 10px; padding: 15px; flex-direction: column; gap: 15px; }
-        .sub-title { font-size: 1rem; color: #00e5ff; margin: 8px 0 5px 0; font-weight: bold; border-bottom: 1px solid rgba(0,229,255,0.2); padding-bottom: 3px;}
-        .file-item { display: flex; flex-direction: column; gap: 10px; background: rgba(255, 255, 255, 0.03); padding: 12px; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.05); }
-        .file-name { font-size: 0.95rem; color: #e0e0e0; }
-        .btn-group { display: flex; gap: 8px; justify-content: flex-end; }
-        .action-btn { text-decoration: none; padding: 5px 12px; border-radius: 4px; font-weight: bold; font-size: 0.75rem; text-align: center; flex: 1; max-width: 90px; }
-        .view-btn { background-color: transparent; color: #d500f9; border: 1px solid #d500f9; }
-        .down-btn { background-color: #d500f9; color: #ffffff; border: 1px solid #d500f9; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organic Chemistry - BioChem Data</title>
+<meta name="description" content="Organic Chemistry - course material, Second Year · Second Semester.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-    <a href="second-year.html" class="back-btn">← Second Year</a>
-    <header><h1>🧪 Organic Chemistry</h1></header>
-    <div class="main-container">
-        
-        <button class="category-btn" onclick="togglePanel('course1-panel')">🧬 1. Proteins & Amino Acids</button>
-        <div id="course1-panel" class="content-panel">
-            <div class="sub-title">📚 Course Book</div>
-            <div class="file-item"><span class="file-name">📄 Proteins & Amino Acids Full Book</span><div class="btn-group"><a href="org-protein-book.pdf" class="action-btn view-btn" target="_blank">View</a><a href="org-protein-book.pdf" class="action-btn down-btn" download>Download</a></div></div>
-            <div class="sub-title">📝 القديمة تبييضات</div>
-            <div class="file-item"><span class="file-name">📝 تبييض بروتين 1</span><div class="btn-group"><a href="tab-protein1.pdf" class="action-btn view-btn" target="_blank">View</a><a href="tab-protein1.pdf" class="action-btn down-btn" download>Download</a></div></div>
-            <div class="file-item"><span class="file-name">📝 تبييض بروتين 2</span><div class="btn-group"><a href="tab-protein2.pdf" class="action-btn view-btn" target="_blank">View</a><a href="tab-protein2.pdf" class="action-btn down-btn" download>Download</a></div></div>
-        </div>
-
-        <button class="category-btn" onclick="togglePanel('course2-panel')">📐 2. Stereochemistry</button>
-        <div id="course2-panel" class="content-panel">
-            <div class="sub-title">📖 Reference Book</div>
-            <div class="file-item"><span class="file-name">📄 Stereochemistry Reference Book</span><div class="btn-group"><a href="stereo-reference.pdf" class="action-btn view-btn" target="_blank">View</a><a href="stereo-reference.pdf" class="action-btn down-btn" download>Download</a></div></div>
-            <div class="sub-title">📝 تبييضات قديمة</div>
-            <div class="file-item"><span class="file-name">📝 تبييض استيريو 1</span><div class="btn-group"><a href="tab-stereo1.pdf" class="action-btn view-btn" target="_blank">View</a><a href="tab-stereo1.pdf" class="action-btn down-btn" download>Download</a></div></div>
-            <div class="file-item"><span class="file-name">📝 تبييض استيريو 2</span><div class="btn-group"><a href="tab-stereo2.pdf" class="action-btn view-btn" target="_blank">View</a><a href="tab-stereo2.pdf" class="action-btn down-btn" download>Download</a></div></div>
-        </div>
-
-        <button class="category-btn" onclick="togglePanel('course3-panel')">🧪 3. Heterocyclic Compounds</button>
-        <div id="course3-panel" class="content-panel">
-            <div class="sub-title">📚 Lectures </div>
-            <div class="file-item"><span class="file-name">📄 Lecture 1</span><div class="btn-group"><a href="hetero-lec1.pdf" class="action-btn view-btn" target="_blank">View</a><a href="hetero-lec1.pdf" class="action-btn down-btn" download>Download</a></div></div>
-            <div class="file-item"><span class="file-name">📄 Lecture 2 & 3</span><div class="btn-group"><a href="hetero-lec2-3.pdf" class="action-btn view-btn" target="_blank">View</a><a href="hetero-lec2-3.pdf" class="action-btn down-btn" download>Download</a></div></div>
-            <div class="file-item"><span class="file-name">📄 Lecture 4 & 5</span><div class="btn-group"><a href="hetero-lec4-5.pdf" class="action-btn view-btn" target="_blank">View</a><a href="hetero-lec4-5.pdf" class="action-btn down-btn" download>Download</a></div></div>
-            <div class="file-item"><span class="file-name">📄 Lecture 6</span><div class="btn-group"><a href="hetero-lec6.pdf" class="action-btn view-btn" target="_blank">View</a><a href="hetero-lec6.pdf" class="action-btn down-btn" download>Download</a></div></div>
-            <div class="file-item"><span class="file-name">📄 Lecture 7</span><div class="btn-group"><a href="hetero-lec7.pdf" class="action-btn view-btn" target="_blank">View</a><a href="hetero-lec7.pdf" class="action-btn down-btn" download>Download</a></div></div>
-            <div class="file-item"><span class="file-name">📄 Lecture 8</span><div class="btn-group"><a href="hetero-lec8.pdf" class="action-btn view-btn" target="_blank">View</a><a href="hetero-lec8.pdf" class="action-btn down-btn" download>Download</a></div></div>
-            <div class="file-item"><span class="file-name">📄 Lecture 9</span><div class="btn-group"><a href="hetero-lec9.pdf" class="action-btn view-btn" target="_blank">View</a><a href="hetero-lec9.pdf" class="action-btn down-btn" download>Download</a></div></div>
-            
-            <div class="sub-title">📖 الكتب والتبييضات المساعدة</div>
-            <div class="file-item"><span class="file-name">📘 كتاب الدكتور صابر</span><div class="btn-group"><a href="saber-book.pdf" class="action-btn view-btn" target="_blank">View</a><a href="saber-book.pdf" class="action-btn down-btn" download>Download</a></div></div>
-            <div class="file-item"><span class="file-name">📝 تبييضات قديمة - هيتيرو</span><div class="btn-group"><a href="tab-hetero.pdf" class="action-btn view-btn" target="_blank">View</a><a href="tab-hetero.pdf" class="action-btn down-btn" download>Download</a></div></div>
-        </div>
-
-        <button class="category-btn" onclick="togglePanel('practical-panel')">🔬 Practical (العملي والاسكيمات)</button>
-        <div id="practical-panel" class="content-panel">
-            <div class="sub-title">📋 Schemes</div>
-            <div class="file-item">
-                <span class="file-name">📄 Organic Practical Schemes</span>
-                <div class="btn-group">
-                    <a href="organic-schemes.pdf" class="action-btn view-btn" target="_blank">View</a>
-                    <a href="organic-schemes.pdf" class="action-btn down-btn" download>Download</a>
-                </div>
-            </div>
-        </div>
-
-    </div>
-    <script>
-        function togglePanel(panelId) {
-            var panel = document.getElementById(panelId);
-            panel.style.display = (panel.style.display === "none" || panel.style.display === "") ? "flex" : "none";
-        }
-    </script>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html"><span class="brand-mark"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.1"/><ellipse cx="12" cy="12" rx="9" ry="4"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(120 12 12)"/></svg></span><span>BioChem Data</span></a>
+    <nav class="topnav"><a href="second-year.html" aria-current="page">Year 2</a><a href="third-year.html">Year 3</a><a href="fourth-year.html">Year 4</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<nav class="crumbs"><a href="second-year.html">Second Year</a><span class="sep">/</span><span>Organic Chemistry</span></nav><section class="hero">
+  <h1>Organic Chemistry</h1>
+  <p class="lede">Proteins and amino acids, stereochemistry and heterocyclic compounds.</p>
+  <div class="chips"><span class="chip">0 of 16 files</span><span class="chip chip--gold">Second Year · Second Semester</span></div>
+</section><div class="panel">
+  <details class="section" open>
+    <summary class="section-head"><span class="section-title">Proteins &amp; amino acids</span><span class="section-meta">0 files</span></summary>
+    <ul class="file-list">
+      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Proteins &amp; amino acids book</span><span class="file-meta">Book &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Protein tables 1</span><span class="file-meta">Tables &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Protein tables 2</span><span class="file-meta">Tables &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>
+    </ul>
+  </details>
+  <details class="section" open>
+    <summary class="section-head"><span class="section-title">Stereochemistry</span><span class="section-meta">0 files</span></summary>
+    <ul class="file-list">
+      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Stereochemistry reference</span><span class="file-meta">Reference &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Stereochemistry tables 1</span><span class="file-meta">Tables &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Stereochemistry tables 2</span><span class="file-meta">Tables &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>
+    </ul>
+  </details>
+  <details class="section" open>
+    <summary class="section-head"><span class="section-title">Heterocyclic compounds</span><span class="section-meta">0 files</span></summary>
+    <ul class="file-list">
+      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Heterocycles – lecture 1</span><span class="file-meta">Lecture &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Heterocycles – lectures 2 &amp; 3</span><span class="file-meta">Lecture &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Heterocycles – lectures 4 &amp; 5</span><span class="file-meta">Lecture &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Heterocycles – lecture 6</span><span class="file-meta">Lecture &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Heterocycles – lecture 7</span><span class="file-meta">Lecture &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Heterocycles – lecture 8</span><span class="file-meta">Lecture &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Heterocycles – lecture 9</span><span class="file-meta">Lecture &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Dr. Saber – book</span><span class="file-meta">Book &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Heterocycles tables</span><span class="file-meta">Tables &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>
+    </ul>
+  </details>
+  <details class="section" open>
+    <summary class="section-head"><span class="section-title">Practical</span><span class="section-meta">0 files</span></summary>
+    <ul class="file-list">
+      <li class="file-row is-pending">
+        <span class="file-type file-type--muted">PDF</span>
+        <span class="file-body"><span class="file-name">Organic schemes – practical</span><span class="file-meta">Schemes &middot; not uploaded yet</span></span>
+        <span class="file-actions"><span class="pill">Pending</span></span>
+      </li>
+    </ul>
+  </details>
+</div>
+<p class="lede" style="margin-top:22px;font-size:.8rem">Files open in the browser or download straight from this page. Sections marked <span class="pill">Pending</span> are listed on the course outline but not uploaded yet.</p>
+</main>
+<footer class="site-footer">
+  BioChem Data &middot; Biochemistry Department, Al-Azhar University &middot; Cairo<br>
+  <a href="index.html">Home</a> &middot; <a href="second-year.html">Second Year</a> &middot; <a href="third-year.html">Third Year</a> &middot; <a href="fourth-year.html">Fourth Year</a>
+</footer>
 </body>
 </html>
