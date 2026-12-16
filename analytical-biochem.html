@@ -1,196 +1,221 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Analytical Biochemistry (ك ح 361)</title>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg-dark: #070c18;
-            --card-bg: rgba(13, 22, 41, 0.75);
-            --card-border: rgba(56, 189, 248, 0.2);
-            --accent-cyan: #38bdf8;
-            --accent-emerald: #10b981;
-            --text-gold: #fbbf24;
-            --text-white: #f8fafc;
-        }
-
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Plus Jakarta Sans', sans-serif; }
-
-        body {
-            background-color: var(--bg-dark);
-            background-image: 
-                radial-gradient(circle at 15% 80%, rgba(56, 189, 248, 0.15) 0%, transparent 40%),
-                url('Analytical Biochemistry.png');
-            background-size: cover; background-position: center; background-attachment: fixed;
-            color: var(--text-white); min-height: 100vh; display: flex; justify-content: center; align-items: center; padding: 3rem 1rem; position: relative;
-        }
-
-        .back-btn {
-            position: absolute; top: 20px; left: 20px;
-            display: inline-flex; align-items: center; gap: 8px;
-            padding: 0.65rem 1.3rem; background: rgba(15, 23, 42, 0.75);
-            border: 1px solid var(--card-border); border-radius: 50px;
-            color: var(--text-white); text-decoration: none; font-size: 0.88rem; font-weight: 700;
-            backdrop-filter: blur(12px); transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4); z-index: 10;
-        }
-        .back-btn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.3s ease; }
-        .back-btn:hover { border-color: var(--accent-cyan); background: rgba(56, 189, 248, 0.15); box-shadow: 0 0 20px rgba(56, 189, 248, 0.4); transform: translateX(-4px); }
-        .back-btn:hover svg { transform: translateX(-3px); }
-
-        .subject-container {
-            width: 100%; max-width: 650px; backdrop-filter: blur(16px);
-            padding: 2.2rem 1.8rem; border-radius: 20px; background: var(--card-bg);
-            border: 1px solid rgba(255, 255, 255, 0.08); box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6);
-        }
-
-        .header-box { text-align: center; margin-bottom: 1.8rem; }
-        .main-title { font-size: 1.8rem; font-weight: 800; color: var(--accent-cyan); }
-        .code-badge { display: inline-block; background: rgba(56, 189, 248, 0.15); border: 1px solid rgba(56, 189, 248, 0.3); padding: 0.25rem 0.8rem; border-radius: 20px; font-size: 0.8rem; font-weight: 600; color: #7dd3fc; margin-top: 6px; }
-
-        .section-header { font-size: 1.1rem; font-weight: 700; color: var(--text-gold); margin: 1.5rem 0 1rem; display: flex; align-items: center; gap: 8px; }
-
-        .accordion-item { border: 1px solid var(--card-border); border-radius: 12px; margin-bottom: 10px; overflow: hidden; background: rgba(15, 23, 42, 0.5); transition: all 0.3s ease; }
-        .accordion-btn { width: 100%; padding: 1rem 1.2rem; background: transparent; border: none; outline: none; color: var(--text-white); font-weight: 600; font-size: 0.95rem; display: flex; justify-content: space-between; align-items: center; cursor: pointer; transition: background 0.3s ease; }
-        .accordion-btn:hover { background: rgba(56, 189, 248, 0.1); }
-        .doc-info { display: flex; align-items: center; gap: 10px; }
-        .arrow-icon { font-size: 0.75rem; color: var(--accent-cyan); transition: transform 0.3s ease; }
-
-        .accordion-item.active .arrow-icon { transform: rotate(180deg); }
-        .accordion-item.active { border-color: var(--accent-cyan); }
-
-        .accordion-content { display: none; padding: 1rem; background: rgba(7, 12, 24, 0.5); border-top: 1px solid rgba(255, 255, 255, 0.05); }
-        .accordion-item.active .accordion-content { display: block; }
-
-        .file-card { display: flex; justify-content: space-between; align-items: center; padding: 0.8rem 1rem; background: rgba(30, 41, 59, 0.6); border-radius: 8px; margin-bottom: 8px; }
-        .file-card:last-child { margin-bottom: 0; }
-        .file-name { font-size: 0.88rem; color: #e2e8f0; }
-
-        .file-actions { display: flex; gap: 8px; }
-        .action-btn { padding: 0.4rem 0.9rem; border-radius: 6px; text-decoration: none; font-size: 0.8rem; font-weight: 700; transition: all 0.2s ease; }
-        .btn-view { border: 1px solid var(--accent-cyan); color: var(--accent-cyan); background: rgba(56, 189, 248, 0.05); }
-        .btn-view:hover { background: var(--accent-cyan); color: #000; }
-        .btn-download { background: #ff007f; color: #ffffff; border: none; }
-        .btn-download:hover { opacity: 0.85; }
-
-        .practical-item { border-color: rgba(16, 185, 129, 0.3); }
-        .practical-item .accordion-btn { color: #6ee7b7; }
-        .practical-item.active { border-color: var(--accent-emerald); }
-
-        @media (max-width: 480px) {
-            .file-card { flex-direction: column; align-items: flex-start; gap: 10px; }
-            .file-actions { width: 100%; justify-content: flex-end; }
-            .subject-container { padding: 1.5rem 1rem; }
-            .back-btn { top: 12px; left: 12px; padding: 0.4rem 0.8rem; font-size: 0.8rem; }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analytical Biochemistry - BioChem Data</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="year3.css">
 </head>
-<body>
-
-<a href="third-year.html" class="back-btn">
-    <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-    <span>Back</span>
-</a>
-
+<body style="--page-bg: url('Analytical Biochemistry.png')">
+<a href="third-year.html" class="back-btn">← Third Year</a>
 <div class="subject-container">
-    <div class="header-box">
-        <h1 class="main-title">Analytical Biochemistry</h1>
-        <span class="code-badge">ك ح 361</span>
-    </div>
-
-    <div class="section-header">📖 Theoretical Lectures</div>
-    
-    <div class="accordion-item">
-        <button class="accordion-btn" onclick="toggleAccordion(this)">
-            <div class="doc-info"><span>👨‍🏫</span><span>Prof. Dr. Ahmed Talaat</span></div>
-            <span class="arrow-icon">▼</span>
-        </button>
-        <div class="accordion-content">
-            <div class="file-card">
-                <span class="file-name">📄 Lecture Material</span>
-                <div class="file-actions">
-                    <a href="#" target="_blank" class="action-btn btn-view">View</a>
-                    <a href="#" download class="action-btn btn-download">Download</a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="accordion-item">
-        <button class="accordion-btn" onclick="toggleAccordion(this)">
-            <div class="doc-info"><span>👨‍🏫</span><span>Dr. Mohamed El-Qady</span></div>
-            <span class="arrow-icon">▼</span>
-        </button>
-        <div class="accordion-content">
-            <div class="file-card">
-                <span class="file-name">📄 Lecture Material</span>
-                <div class="file-actions">
-                    <a href="#" target="_blank" class="action-btn btn-view">View</a>
-                    <a href="#" download class="action-btn btn-download">Download</a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="accordion-item">
-        <button class="accordion-btn" onclick="toggleAccordion(this)">
-            <div class="doc-info"><span>👨‍🏫</span><span>Dr. Amr Yehia</span></div>
-            <span class="arrow-icon">▼</span>
-        </button>
-        <div class="accordion-content">
-            <div class="file-card">
-                <span class="file-name">📄 Lecture Material</span>
-                <div class="file-actions">
-                    <a href="#" target="_blank" class="action-btn btn-view">View</a>
-                    <a href="#" download class="action-btn btn-download">Download</a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="accordion-item">
-        <button class="accordion-btn" onclick="toggleAccordion(this)">
-            <div class="doc-info"><span>👨‍🏫</span><span>Dr. El-Maghawry Hegazy</span></div>
-            <span class="arrow-icon">▼</span>
-        </button>
-        <div class="accordion-content">
-            <div class="file-card">
-                <span class="file-name">📄 Lecture Material</span>
-                <div class="file-actions">
-                    <a href="#" target="_blank" class="action-btn btn-view">View</a>
-                    <a href="#" download class="action-btn btn-download">Download</a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="section-header">🔬 Practical Lab</div>
-
-    <div class="accordion-item practical-item">
-        <button class="accordion-btn" onclick="toggleAccordion(this)">
-            <div class="doc-info"><span>🧪</span><span>Analytical Biochemistry Practical Lab (ك ح 361)</span></div>
-            <span class="arrow-icon">▼</span>
-        </button>
-        <div class="accordion-content">
-            <div class="file-card">
-                <span class="file-name">📄 Lab Guide</span>
-                <div class="file-actions">
-                    <a href="#" target="_blank" class="action-btn btn-view">View</a>
-                    <a href="#" download class="action-btn btn-download">Download</a>
-                </div>
-            </div>
-        </div>
-    </div>
+<div class="header-box">
+<h1 class="main-title">Analytical Biochemistry</h1>
+<span class="code-badge">ك ح 361</span>
+<p class="count-note">22 PDFs · Al-Azhar University - Cairo</p>
 </div>
-
+  <div class="accordion-item">
+    <button class="accordion-btn" onclick="toggleAccordion(this)">
+      <div class="doc-info"><span>Nucleotides Metabolism</span><span class="portion-count">3 files</span></div>
+      <span class="arrow-icon">▼</span>
+    </button>
+    <div class="accordion-content">
+      <div class="file-card">
+        <span class="file-name">📄 محاضر(١)نيوكلوتيد</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/nucleotides-metabolism/LEC%20-%20%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%28%D9%A1%29%D9%86%D9%8A%D9%88%D9%83%D9%84%D9%88%D8%AA%D9%8A%D8%AF.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/nucleotides-metabolism/LEC%20-%20%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%28%D9%A1%29%D9%86%D9%8A%D9%88%D9%83%D9%84%D9%88%D8%AA%D9%8A%D8%AF.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📖 Nucleotide book</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/nucleotides-metabolism/BOOK%20-%20Nucleotide%20book.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/nucleotides-metabolism/BOOK%20-%20Nucleotide%20book.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">❓ Unit_1_Nucleotide_Metabolism_Imperial_with_Answers</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/nucleotides-metabolism/QB%20-%20Unit_1_Nucleotide_Metabolism_Imperial_with_Answers.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/nucleotides-metabolism/QB%20-%20Unit_1_Nucleotide_Metabolism_Imperial_with_Answers.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <button class="accordion-btn" onclick="toggleAccordion(this)">
+      <div class="doc-info"><span>Instrumental Analysis</span><span class="portion-count">5 files</span></div>
+      <span class="arrow-icon">▼</span>
+    </button>
+    <div class="accordion-content">
+      <div class="file-card">
+        <span class="file-name">📄 Cell Culture and DNA Isolation-1</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/instrumental/LEC%20-%20Cell%20Culture%20and%20DNA%20Isolation-1.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/instrumental/LEC%20-%20Cell%20Culture%20and%20DNA%20Isolation-1.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📄 instrumental</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/instrumental/LEC%20-%20instrumental.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/instrumental/LEC%20-%20instrumental.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📄 PCR</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/instrumental/LEC%20-%20PCR.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/instrumental/LEC%20-%20PCR.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📄 Spectrophotometry_</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/instrumental/LEC%20-%20Spectrophotometry_.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/instrumental/LEC%20-%20Spectrophotometry_.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">❓ Instrumental Question Bank</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/instrumental/QB%20-%20Instrumental%20Question%20Bank.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/instrumental/QB%20-%20Instrumental%20Question%20Bank.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <button class="accordion-btn" onclick="toggleAccordion(this)">
+      <div class="doc-info"><span>Protein Metabolism</span><span class="portion-count">5 files</span></div>
+      <span class="arrow-icon">▼</span>
+    </button>
+    <div class="accordion-content">
+      <div class="file-card">
+        <span class="file-name">📄 4th L1</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/protein-metabolism/LEC%20-%204th%20L1.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/protein-metabolism/LEC%20-%204th%20L1.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📄 Amino Acid Product_</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/protein-metabolism/LEC%20-%20Amino%20Acid%20Product_.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/protein-metabolism/LEC%20-%20Amino%20Acid%20Product_.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📖 Protein book</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/protein-metabolism/BOOK%20-%20Protein%20book.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/protein-metabolism/BOOK%20-%20Protein%20book.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📖 Protein_Metabolism_Book</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/protein-metabolism/BOOK%20-%20Protein_Metabolism_Book.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/protein-metabolism/BOOK%20-%20Protein_Metabolism_Book.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">❓ Protein Metabolism Question Bank</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/protein-metabolism/QB%20-%20Protein%20Metabolism%20Question%20Bank.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/protein-metabolism/QB%20-%20Protein%20Metabolism%20Question%20Bank.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <button class="accordion-btn" onclick="toggleAccordion(this)">
+      <div class="doc-info"><span>Quality Control</span><span class="portion-count">7 files</span></div>
+      <span class="arrow-icon">▼</span>
+    </button>
+    <div class="accordion-content">
+      <div class="file-card">
+        <span class="file-name">📄 Quality Control of Paracetamol (500mg)</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/quality-control/LEC%20-%20Quality%20Control%20of%20Paracetamol%20%28500mg%29.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/quality-control/LEC%20-%20Quality%20Control%20of%20Paracetamol%20%28500mg%29.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📄 Quality_control_1</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/quality-control/LEC%20-%20Quality_control_1.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/quality-control/LEC%20-%20Quality_control_1.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📄 Quality_control_2</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/quality-control/LEC%20-%20Quality_control_2.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/quality-control/LEC%20-%20Quality_control_2.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📄 Quality_control_3</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/quality-control/LEC%20-%20Quality_control_3.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/quality-control/LEC%20-%20Quality_control_3.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📄 Quality_control_4</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/quality-control/LEC%20-%20Quality_control_4.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/quality-control/LEC%20-%20Quality_control_4.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📝 IMG-20261201-WA0024</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/quality-control/SUM%20-%20IMG-20261201-WA0024.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/quality-control/SUM%20-%20IMG-20261201-WA0024.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📝 ٢٠٢٦١٢٠١_١١٠٨٠٩</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/quality-control/SUM%20-%20%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A2%D9%A0%D9%A1_%D9%A1%D9%A1%D9%A0%D9%A8%D9%A0%D9%A9.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/quality-control/SUM%20-%20%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A2%D9%A0%D9%A1_%D9%A1%D9%A1%D9%A0%D9%A8%D9%A0%D9%A9.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <button class="accordion-btn" onclick="toggleAccordion(this)">
+      <div class="doc-info"><span>Exams</span><span class="portion-count">2 files</span></div>
+      <span class="arrow-icon">▼</span>
+    </button>
+    <div class="accordion-content">
+      <div class="file-card">
+        <span class="file-name">📜 Biochemistry 361 Final exam</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/exams/EXAM%20-%20Biochemistry%20361%20Final%20exam.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/exams/EXAM%20-%20Biochemistry%20361%20Final%20exam.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📜 Final Exam 2025_</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-361/exams/EXAM%20-%20Final%20Exam%202025_.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-361/exams/EXAM%20-%20Final%20Exam%202025_.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+    </div>
+  </div>
+<p class="footer-note">Every file opens in the browser or downloads straight from this page.<br>Third Year · First Semester · BioChem Data</p>
+</div>
 <script>
-    function toggleAccordion(button) {
-        const item = button.parentElement;
-        item.classList.toggle('active');
-    }
+function toggleAccordion(button) {
+  button.parentElement.classList.toggle('active');
+}
 </script>
-
 </body>
 </html>

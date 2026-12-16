@@ -3,218 +3,254 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Protein Metabolism & Minerals (ك ح 366+367)</title>
+<title>Metabolism - BioChem Data</title>
+<link rel="icon" type="image/png" href="favicon.png">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-<style>
-:root {--bg-dark: #070c18;
-       --card-bg: rgba(13, 22, 41, 0.75);
-       --card-border: rgba(56, 189, 248, 0.2);
-       --accent-cyan: #38bdf8;
-       --accent-emerald: #10b981;
-       --text-gold: #fbbf24;
-       --text-white: #f8fafc;} * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Plus Jakarta Sans', sans-serif; }
-
-body { background-color: var(--bg-dark);
-       background-image: radial-gradient(circle at 15% 20%, rgba(56, 189, 248, 0.12) 0%, transparent 40%),
-          url('Protein Metabolism & Minerals.png');      
-       background-size: cover;
-       background-position: center;
-       background-attachment: fixed;
-       color: var(--text-white);
-       min-height: 100vh;
-       display: flex;
-       justify-content: center;
-       align-items: center;
-       padding: 3rem 1rem;
-       position: relative; }
-
-.back-btn { position: absolute; top: 20px; left: 20px;
-            display: inline-flex; align-items: center; gap: 8px;
-            padding: 0.6rem 1.2rem;
-            background: rgba(15, 23, 42, 0.8);
-            border: 1px solid var(--card-border);
-            border-radius: 50px; color: var(--text-white);
-            text-decoration: none; font-size: 0.85rem; font-weight: 600;
-            backdrop-filter: blur(12px); transition: all 0.3s ease;
-            z-index: 10; }
-    
-.back-btn:hover { border-color: var(--accent-cyan);
-                  background: rgba(56, 189, 248, 0.2);
-                  transform: translateX(-3px); }
-
-.subject-container { width: 100%; max-width: 650px;
-                     backdrop-filter: blur(16px);
-                     padding: 2.2rem 1.8rem; border-radius: 20px;
-                     background: var(--card-bg);
-                     border: 1px solid rgba(255, 255, 255, 0.08);
-                     box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6); }
-
-.header-box { text-align: center; margin-bottom: 1.8rem; }
-.main-title { font-size: 1.8rem; font-weight: 800; color: var(--accent-cyan); }
-.code-badge { display: inline-block; background: rgba(56, 189, 248, 0.15);
-              border: 1px solid rgba(56, 189, 248, 0.3); padding: 0.25rem 0.8rem;
-              border-radius: 20px; font-size: 0.8rem; font-weight: 600;
-              color: #7dd3fc; margin-top: 6px; }
-
-.section-header { font-size: 1.1rem; font-weight: 700; color: var(--text-gold);
-            margin: 1.5rem 0 1rem; display: flex; align-items: center; gap: 8px; }
-
-.accordion-item { border: 1px solid var(--card-border);
-                  border-radius: 12px; margin-bottom: 10px;
-                  overflow: hidden; background: rgba(15, 23, 42, 0.5);
-                  transition: all 0.3s ease; }
-
-.accordion-btn { width: 100%; padding: 1rem 1.2rem;
-                 background: transparent; border: none; outline: none;
-                 color: var(--text-white); font-weight: 600; font-size: 0.95rem;
-                 display: flex; justify-content: space-between; align-items: center;
-                 cursor: pointer; transition: background 0.3s ease; }
-.accordion-btn:hover { background: rgba(56, 189, 248, 0.1); }
-.doc-info { display: flex; align-items: center; gap: 10px; }
-.arrow-icon { font-size: 0.75rem; color: var(--accent-cyan); transition: transform 0.3s ease; }
-
-.accordion-item.active .arrow-icon { transform: rotate(180deg); }
-.accordion-item.active { border-color: var(--accent-cyan); }
-
-.accordion-content { display: none;
-                     padding: 1rem;
-                     background: rgba(7, 12, 24, 0.5);
-                     border-top: 1px solid rgba(255, 255, 255, 0.05); }
-.accordion-item.active .accordion-content { display: block; }
-
-.file-card { display: flex; justify-content: space-between; align-items: center;
-             padding: 0.8rem 1rem; background: rgba(30, 41, 59, 0.6);
-             border-radius: 8px; margin-bottom: 8px; }
-.file-card:last-child { margin-bottom: 0; }
-.file-name { font-size: 0.88rem; color: #e2e8f0; }
-
-.file-actions { display: flex; gap: 8px; }
-.action-btn { padding: 0.4rem 0.9rem; border-radius: 6px;
-              text-decoration: none; font-size: 0.8rem; font-weight: 700;
-              transition: all 0.2s ease; }
-.btn-view {
-            border: 1px solid var(--accent-cyan); color: var(--accent-cyan);
-            background: rgba(56, 189, 248, 0.05);
-        }
-.btn-view:hover { background: var(--accent-cyan); color: #000; }
-
-.btn-download {
-            background: #ff007f; color: #ffffff; border: none;
-        }
-.btn-download:hover { opacity: 0.85; }
-
-.practical-item { border-color: rgba(16, 185, 129, 0.3); }
-.practical-item .accordion-btn { color: #6ee7b7; }
-.practical-item.active { border-color: var(--accent-emerald); }
-
-@media (max-width: 480px) { .file-card { flex-direction: column; align-items: flex-start; gap: 10px; }
-                            .file-actions { width: 100%; justify-content: flex-end; }
-                            .subject-container { padding: 1.5rem 1rem; }
-                            .back-btn { top: 12px; left: 12px; padding: 0.4rem 0.8rem; font-size: 0.8rem; } }
-</style>
+<link rel="stylesheet" href="year3.css">
 </head>
-<body>
-<a href="third-year.html" class="back-btn">
-    <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-    <span>Back</span></a>
+<body style="--page-bg: url('Protein Metabolism & Minerals.png')">
+<a href="third-year.html" class="back-btn">← Third Year</a>
 <div class="subject-container">
-    <div class="header-box">
-<h1 class="main-title">Protein Metabolism & Minerals</h1>
+<div class="header-box">
+<h1 class="main-title">Metabolism</h1>
 <span class="code-badge">ك ح 366 + ك ح 367</span>
+<p class="count-note">27 PDFs · Al-Azhar University - Cairo</p>
 </div>
-
-<div class="section-header">📖 Theoretical Lectures</div>
-    
-<div class="accordion-item">
-        <button class="accordion-btn" onclick="toggleAccordion(this)">
-        <div class="doc-info"><span>👨‍🏫</span><span>Dr. Mohamed El-Qady</span></div>
-        <span class="arrow-icon">▼</span>
-        </button>
-        <div class="accordion-content">
-        <div class="file-card">
-                <span class="file-name">📄 Lecture 1: Protein Metabolism</span>
-                <div class="file-actions">
-                <a href="name file" target="_blank" class="action-btn btn-view">View</a>
-                <a href="name file" download class="action-btn btn-download">Download</a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="accordion-item">
-            <button class="accordion-btn" onclick="toggleAccordion(this)">
-            <div class="doc-info"><span>👨‍🏫</span><span>Dr. Amr Yehia</span></div>
-            <span class="arrow-icon">▼</span>
-            </button>
-            <div class="accordion-content">
-            <div class="file-card">
-                    <span class="file-name">📄 Minerals Metabolism</span>
-                    <div class="file-actions">
-                    <a href="name file" target="_blank" class="action-btn btn-view">View</a>
-                    <a href="name file" download class="action-btn btn-download">Download</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    
-    <div class="accordion-item">
-        <button class="accordion-btn" onclick="toggleAccordion(this)">
-        <div class="doc-info"><span>👨‍🏫</span><span>Dr. El-Maghawry Hegazy</span></div>
-        <span class="arrow-icon">▼</span>
-        </button>
-        <div class="accordion-content">
-        <div class="file-card">
-                <span class="file-name">📄 Lecture Material</span>
-                <div class="file-actions">
-                <a href="name file" target="_blank" class="action-btn btn-view">View</a>
-                <a href="name file" download class="action-btn btn-download">Download</a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="accordion-item">
-        <button class="accordion-btn" onclick="toggleAccordion(this)">
-        <div class="doc-info"><span>👨‍🏫</span><span>Dr. Mohamed Fares</span></div>
-        <span class="arrow-icon">▼</span>
-        </button>
-        <div class="accordion-content">
-        <div class="file-card">
-                <span class="file-name">📄 Lecture Material</span>
-                <div class="file-actions">
-                <a href="name file" target="_blank" class="action-btn btn-view">View</a>
-                <a href="name file" download class="action-btn btn-download">Download</a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="section-header">🔬 Practical Lab</div>
-    <div class="accordion-item practical-item">
+  <div class="accordion-item">
     <button class="accordion-btn" onclick="toggleAccordion(this)">
-    <div class="doc-info"><span>🧪</span><span>Protein Metabolism Practical Lab</span></div>
-    <span class="arrow-icon">▼</span>
+      <div class="doc-info"><span>Carbohydrate Metabolism</span><span class="portion-count">7 files</span></div>
+      <span class="arrow-icon">▼</span>
     </button>
     <div class="accordion-content">
-    <div class="file-card">
-                <span class="file-name">📄 Lab Guide</span>
-                <div class="file-actions">
-                <a href="#" target="_blank" class="action-btn btn-view">View</a>
-                <a href="#" download class="action-btn btn-download">Download</a>
-                </div>
-            </div>
+      <div class="file-card">
+        <span class="file-name">📄 Bio II Second Lecture CHO Metabolism Part II Dr Emad Gamil</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/carbohydrate-metabolism/LEC%20-%20Bio%20II%20Second%20Lecture%20CHO%20Metabolism%20Part%20II%20Dr%20Emad%20Gamil.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/carbohydrate-metabolism/LEC%20-%20Bio%20II%20Second%20Lecture%20CHO%20Metabolism%20Part%20II%20Dr%20Emad%20Gamil.pdf" download class="action-btn btn-download">Download</a>
         </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📄 Bio_II_First_Lecture_CHO_Metabolism_Part_I_Dr_Emad_Gamil_unlocked</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/carbohydrate-metabolism/LEC%20-%20Bio_II_First_Lecture_CHO_Metabolism_Part_I_Dr_Emad_Gamil_unlocked.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/carbohydrate-metabolism/LEC%20-%20Bio_II_First_Lecture_CHO_Metabolism_Part_I_Dr_Emad_Gamil_unlocked.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📄 Bio_II_Fourth_Lecture_CHO_Metabolism_Part_III_Dr_Emad_Gluconeogenesis</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/carbohydrate-metabolism/LEC%20-%20Bio_II_Fourth_Lecture_CHO_Metabolism_Part_III_Dr_Emad_Gluconeogenesis.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/carbohydrate-metabolism/LEC%20-%20Bio_II_Fourth_Lecture_CHO_Metabolism_Part_III_Dr_Emad_Gluconeogenesis.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📄 Lec.II Gluconeogenesis Dr. Maghawry Hegazy</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/carbohydrate-metabolism/LEC%20-%20Lec.II%20Gluconeogenesis%20Dr.%20Maghawry%20Hegazy.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/carbohydrate-metabolism/LEC%20-%20Lec.II%20Gluconeogenesis%20Dr.%20Maghawry%20Hegazy.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📄 دورة كربس د. مغاوري</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/carbohydrate-metabolism/LEC%20-%20%D8%AF%D9%88%D8%B1%D8%A9%20%D9%83%D8%B1%D8%A8%D8%B3%20%D8%AF.%20%D9%85%D8%BA%D8%A7%D9%88%D8%B1%D9%8A.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/carbohydrate-metabolism/LEC%20-%20%D8%AF%D9%88%D8%B1%D8%A9%20%D9%83%D8%B1%D8%A8%D8%B3%20%D8%AF.%20%D9%85%D8%BA%D8%A7%D9%88%D8%B1%D9%8A.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">❓ Unit_2_Carbohydrate_Glycolysis_Krebs_Imperial_with_Answers</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/carbohydrate-metabolism/QB%20-%20Unit_2_Carbohydrate_Glycolysis_Krebs_Imperial_with_Answers.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/carbohydrate-metabolism/QB%20-%20Unit_2_Carbohydrate_Glycolysis_Krebs_Imperial_with_Answers.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">❓ Unit_3_HMP_Gluconeogenesis_Glycogen_Imperial_with_Answers</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/carbohydrate-metabolism/QB%20-%20Unit_3_HMP_Gluconeogenesis_Glycogen_Imperial_with_Answers.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/carbohydrate-metabolism/QB%20-%20Unit_3_HMP_Gluconeogenesis_Glycogen_Imperial_with_Answers.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
     </div>
-
+  </div>
+  <div class="accordion-item">
+    <button class="accordion-btn" onclick="toggleAccordion(this)">
+      <div class="doc-info"><span>Lipid Metabolism</span><span class="portion-count">4 files</span></div>
+      <span class="arrow-icon">▼</span>
+    </button>
+    <div class="accordion-content">
+      <div class="file-card">
+        <span class="file-name">📄 Cholesterol metabolism</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/lipid-metabolism/LEC%20-%20Cholesterol%20metabolism.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/lipid-metabolism/LEC%20-%20Cholesterol%20metabolism.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📖 Lipid - Important or not</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/lipid-metabolism/BOOK%20-%20Lipid%20-%20Important%20or%20not.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/lipid-metabolism/BOOK%20-%20Lipid%20-%20Important%20or%20not.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">❓ Lipid_Metabolism_MCQ_Question_Bank</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/lipid-metabolism/QB%20-%20Lipid_Metabolism_MCQ_Question_Bank.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/lipid-metabolism/QB%20-%20Lipid_Metabolism_MCQ_Question_Bank.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📜 Lipids_meta_2024_exam</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/lipid-metabolism/EXAM%20-%20Lipids_meta_2024_exam.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/lipid-metabolism/EXAM%20-%20Lipids_meta_2024_exam.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <button class="accordion-btn" onclick="toggleAccordion(this)">
+      <div class="doc-info"><span>Mineral Metabolism</span><span class="portion-count">3 files</span></div>
+      <span class="arrow-icon">▼</span>
+    </button>
+    <div class="accordion-content">
+      <div class="file-card">
+        <span class="file-name">📖 Mineral book</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/mineral-metabolism/BOOK%20-%20Mineral%20book.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/mineral-metabolism/BOOK%20-%20Mineral%20book.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">❓ Unit_4_Macro_Minerals_Electrolytes_Imperial_with_Answers</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/mineral-metabolism/QB%20-%20Unit_4_Macro_Minerals_Electrolytes_Imperial_with_Answers.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/mineral-metabolism/QB%20-%20Unit_4_Macro_Minerals_Electrolytes_Imperial_with_Answers.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">❓ Unit_5_Trace_Minerals_Imperial_with_Answers</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/mineral-metabolism/QB%20-%20Unit_5_Trace_Minerals_Imperial_with_Answers.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/mineral-metabolism/QB%20-%20Unit_5_Trace_Minerals_Imperial_with_Answers.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <button class="accordion-btn" onclick="toggleAccordion(this)">
+      <div class="doc-info"><span>Tissue Chemistry</span><span class="portion-count">11 files</span></div>
+      <span class="arrow-icon">▼</span>
+    </button>
+    <div class="accordion-content">
+      <div class="file-card">
+        <span class="file-name">📄 02_WM</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/LEC%20-%2002_WM.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/LEC%20-%2002_WM.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📄 03_WM</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/LEC%20-%2003_WM.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/LEC%20-%2003_WM.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📄 04_WM</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/LEC%20-%2004_WM.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/LEC%20-%2004_WM.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📄 05_WM</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/LEC%20-%2005_WM.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/LEC%20-%2005_WM.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📄 Lecture 01 Tissue Chemistry</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/LEC%20-%20Lecture%2001%20Tissue%20Chemistry.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/LEC%20-%20Lecture%2001%20Tissue%20Chemistry.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">❓ Lecture 1 Quiz – Introduction to Functional Histochemistry</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/QB%20-%20Lecture%201%20Quiz%20%E2%80%93%20Introduction%20to%20Functional%20Histochemistry.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/QB%20-%20Lecture%201%20Quiz%20%E2%80%93%20Introduction%20to%20Functional%20Histochemistry.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">❓ Lecture 2 Quiz – Proteins in Tissues</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/QB%20-%20Lecture%202%20Quiz%20%E2%80%93%20Proteins%20in%20Tissues.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/QB%20-%20Lecture%202%20Quiz%20%E2%80%93%20Proteins%20in%20Tissues.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">❓ Lecture 3 – Extracellular Matrix _ Functional Histochemistry</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/QB%20-%20Lecture%203%20%E2%80%93%20Extracellular%20Matrix%20_%20Functional%20Histochemistry.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/QB%20-%20Lecture%203%20%E2%80%93%20Extracellular%20Matrix%20_%20Functional%20Histochemistry.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">❓ Lecture 4 Quiz – Carbohydrates in Cells and Tissues</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/QB%20-%20Lecture%204%20Quiz%20%E2%80%93%20Carbohydrates%20in%20Cells%20and%20Tissues.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/QB%20-%20Lecture%204%20Quiz%20%E2%80%93%20Carbohydrates%20in%20Cells%20and%20Tissues.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📜 1st term Exam 3rd BioChemistry 2024-2025 Histology (Qs).</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/EXAM%20-%201st%20term%20Exam%203rd%20BioChemistry%202024-2025%20Histology%20%28Qs%29..pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/EXAM%20-%201st%20term%20Exam%203rd%20BioChemistry%202024-2025%20Histology%20%28Qs%29..pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📜 1st term Exam 3rd BioChemistry 2025-2026 Histology (Qs).</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/EXAM%20-%201st%20term%20Exam%203rd%20BioChemistry%202025-2026%20Histology%20%28Qs%29..pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/tissue-chemistry/EXAM%20-%201st%20term%20Exam%203rd%20BioChemistry%202025-2026%20Histology%20%28Qs%29..pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <button class="accordion-btn" onclick="toggleAccordion(this)">
+      <div class="doc-info"><span>Exams</span><span class="portion-count">2 files</span></div>
+      <span class="arrow-icon">▼</span>
+    </button>
+    <div class="accordion-content">
+      <div class="file-card">
+        <span class="file-name">📜 Biochemistry 366+367 Final exam</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/exams/EXAM%20-%20Biochemistry%20366%2B367%20Final%20exam.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/exams/EXAM%20-%20Biochemistry%20366%2B367%20Final%20exam.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+      <div class="file-card">
+        <span class="file-name">📜 Final Exam 2025_</span>
+        <div class="file-actions">
+          <a href="materials/third-year/first-semester/biochem-366-367/exams/EXAM%20-%20Final%20Exam%202025_.pdf" target="_blank" class="action-btn btn-view">View</a>
+          <a href="materials/third-year/first-semester/biochem-366-367/exams/EXAM%20-%20Final%20Exam%202025_.pdf" download class="action-btn btn-download">Download</a>
+        </div>
+      </div>
+    </div>
+  </div>
+<p class="footer-note">Every file opens in the browser or downloads straight from this page.<br>Third Year · First Semester · BioChem Data</p>
 </div>
-
 <script>
-    function toggleAccordion(button) {
-        const item = button.parentElement;
-        item.classList.toggle('active');
-    }
+function toggleAccordion(button) {
+  button.parentElement.classList.toggle('active');
+}
 </script>
-
 </body>
 </html>
