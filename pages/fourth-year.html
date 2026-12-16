@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fourth Year &middot; BioChem Data</title>
+<meta name="description" content="Course material for Biochemistry students at Al-Azhar University, Cairo.">
+<meta name="theme-color" content="#050b16">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="BioChem Data">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark"><svg class="crown" viewBox="0 0 100 100" width="22" height="22" aria-hidden="true"><path d="M20 70 26 38 40 52 50 30 60 52 74 38 80 70Z" fill="currentColor" opacity=".92"/><rect x="20" y="74" width="60" height="6" rx="3" fill="currentColor"/><circle cx="26" cy="34" r="2.6" fill="currentColor"/><circle cx="50" cy="26" r="3" fill="currentColor"/><circle cx="74" cy="34" r="2.6" fill="currentColor"/></svg></span>
+      <span class="brand-text"><span class="brand-name">BioChem Data</span><span class="brand-sub">Imperial Archive</span></span>
+    </a>
+    <button class="search-open" type="button" data-search-open aria-label="Search every file">
+      <svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+      <span>Search</span><kbd>/</kbd>
+    </button>
+    <nav class="topnav"><a href="second-year.html">Year 2</a><a href="third-year.html">Year 3</a><a href="fourth-year.html" aria-current="page">Year 4</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="hero">
+  <p class="eyebrow">Fourth Year</p>
+  <h1>Fourth Year</h1>
+  <p class="lede">Fourth-year material will appear here once it is added to the archive.</p>
+  
+</section>
+<div class="empty">
+  <div class="empty-icon"><svg class="ico" viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h3.5l2 2H18a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7Z"/></svg></div>
+  <h2>Nothing uploaded yet</h2>
+  <p>There is no fourth-year material in the archive yet. When the files are added under materials/fourth-year/, they will be listed here by subject and semester.</p>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-mark"><svg class="crown" viewBox="0 0 100 100" width="30" height="30" aria-hidden="true"><path d="M20 70 26 38 40 52 50 30 60 52 74 38 80 70Z" fill="currentColor" opacity=".92"/><rect x="20" y="74" width="60" height="6" rx="3" fill="currentColor"/><circle cx="26" cy="34" r="2.6" fill="currentColor"/><circle cx="50" cy="26" r="3" fill="currentColor"/><circle cx="74" cy="34" r="2.6" fill="currentColor"/></svg></div>
+  <p class="footer-name">BioChem Data</p>
+  <div>Biochemistry Department &middot; Al-Azhar University &middot; Cairo</div>
+  <div class="footer-links">
+    <a href="../index.html">Home</a>
+    <a href="second-year.html">Second Year</a>
+    <a href="third-year.html">Third Year</a>
+    <a href="fourth-year.html">Fourth Year</a>
+  </div>
+</footer>
+
+<dialog class="search-dialog" id="search-dialog" aria-label="Search every file">
+  <div class="search-shell">
+    <div class="search-bar">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+      <input class="search-input" type="search" id="search-input" placeholder="Search every file, subject or doctor" autocomplete="off" spellcheck="false" aria-controls="search-results">
+      <button class="search-close" type="button" data-search-close>Esc</button>
+    </div>
+    <div class="filters" role="group" aria-label="Filter by type">
+      <button class="filter" type="button" data-cat="" aria-pressed="true">All</button>
+      <button class="filter" type="button" data-cat="lecture" aria-pressed="false">Lectures</button>
+      <button class="filter" type="button" data-cat="book" aria-pressed="false">Books</button>
+      <button class="filter" type="button" data-cat="exam" aria-pressed="false">Exams</button>
+      <button class="filter" type="button" data-cat="qb" aria-pressed="false">Question banks</button>
+      <button class="filter" type="button" data-cat="summary" aria-pressed="false">Summaries</button>
+    </div>
+    <ul class="search-results" id="search-results"></ul>
+    <div class="search-foot" id="search-foot">Search covers every file in the archive.</div>
+  </div>
+</dialog>
+
+<script src="../assets/search.js" data-root="../" defer></script>
+<script>
+if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){});});}
+</script>
+</body>
+</html>
