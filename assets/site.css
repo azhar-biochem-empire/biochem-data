@@ -524,6 +524,15 @@ a:hover{color:var(--gold-100)}
   font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;
   color:var(--fg-dim);
 }
+.file-meta .topic{color:var(--gold-500)}
+.file-doc{
+  display:inline-block;margin-top:5px;
+  font-family:var(--engrave);font-size:.62rem;letter-spacing:.1em;
+  color:var(--gold-200);
+  padding:2px 9px;border-radius:999px;
+  border:1px solid rgba(201,162,39,.26);
+  background:rgba(201,162,39,.07);
+}
 .file-actions{position:relative;z-index:2;display:flex;gap:8px;align-items:center}
 
 /* --- buttons ------------------------------------------------------------ */
