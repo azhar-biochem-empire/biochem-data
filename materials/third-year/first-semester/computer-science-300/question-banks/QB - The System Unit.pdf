@@ -1,0 +1,1602 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 8667
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 22 Tf
+25.2999999999999972 TL
+0 g
+60.1477952755906173 785.1970866141732586 Td
+(Understanding Computers: Today and Tomorrow) Tj
+ET
+BT
+/F1 16 Tf
+18.3999999999999986 TL
+0 g
+124.6777952755905403 756.8506299212598378 Td
+(Topic: The System Unit: Processing and Memory) Tj
+ET
+1.4173228346456694 w
+56.6929133858267775 742.6774015748030706 m
+538.5826771653544256 742.6774015748030706 l
+S
+0. G
+1.4173228346456694 w
+0. G
+1.4173228346456694 w
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+40. 714.3309448818897636 28.3464566929133888 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+48.5039370078740077 697.3270078740157487 Td
+(#) Tj
+ET
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+68.3464566929133781 714.3309448818897636 255.1181102362205024 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+76.850393700787393 697.3270078740157487 Td
+(Question) Tj
+ET
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+323.4645669291339232 714.3309448818897636 231.8154330708660211 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+331.968503937007938 697.3270078740157487 Td
+(Correct Answer) Tj
+ET
+0. G
+1.4173228346456694 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 685.8230708661417339 28.3464566929133888 -63.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 651.569133858267719 Td
+(1) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 685.8230708661417339 255.1181102362205024 -63.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 663.069133858267719 Td
+([Easy - True/False]) Tj
+T* (Digital computers can understand an infinite number) Tj
+T* (of states.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 685.8230708661417339 231.8154330708660211 -63.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 668.819133858267719 Td
+(False) Tj
+T* () Tj
+T* (Explanation: Digital computers can only) Tj
+T* (understand two states, off and on \(0 and 1\).) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 622.8151968503935905 28.3464566929133888 -74.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 582.8112598425195756 Td
+(2) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 622.8151968503935905 255.1181102362205024 -74.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 594.3112598425195756 Td
+([Easy - Short Answer]) Tj
+T* (What is the smallest unit of data a binary computer) Tj
+T* (can recognize?) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 622.8151968503935905 231.8154330708660211 -74.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 605.8112598425196893 Td
+(Bit) Tj
+T* () Tj
+T* (Explanation: A bit is defined as the smallest unit) Tj
+T* (of data that a binary computer can recognize,) Tj
+T* (representing a single 1 or 0.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 548.3073228346456744 28.3464566929133888 -120.5078740157480155 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 485.3033858267716596 Td
+(3) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 548.3073228346456744 255.1181102362205024 -120.5078740157480155 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 531.3033858267716596 Td
+([Easy - Multiple Choice]) Tj
+T* (Which of the following is the primary numbering) Tj
+T* (system used by computers for mathematical) Tj
+T* (computations?) Tj
+T* () Tj
+T* (A. Decimal) Tj
+T* (B. Octal) Tj
+T* (C. Hexadecimal) Tj
+T* (D. Binary) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 548.3073228346456744 231.8154330708660211 -120.5078740157480155 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 514.0533858267716596 Td
+(Binary) Tj
+T* () Tj
+T* (Explanation: The binary numbering system uses) Tj
+T* (only two symbols \(1 and 0\) to represent all) Tj
+T* (possible numbers, which aligns with the two) Tj
+T* (states a digital computer understands.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 427.7994488188976447 28.3464566929133888 -74.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 387.7955118110236867 Td
+(4) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 427.7994488188976447 255.1181102362205024 -74.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 405.0455118110236299 Td
+([Easy - Short Answer]) Tj
+T* (What is the general term for systems used to) Tj
+T* (represent data and programs in a manner understood) Tj
+T* (by the computer?) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 427.7994488188976447 231.8154330708660211 -74.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 410.7955118110236867 Td
+(Coding systems) Tj
+T* () Tj
+T* (Explanation: Coding systems are used to) Tj
+T* (represent data and programs in a manner) Tj
+T* (understood by the computer.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 353.291574803149615 28.3464566929133888 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 301.7876377952756002 Td
+(5) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 353.291574803149615 255.1181102362205024 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 319.0376377952756002 Td
+([Easy - Multiple Choice]) Tj
+T* (Which coding system is designed to represent) Tj
+T* (text-based data in any ancient or modern language) Tj
+T* (and is replacing ASCII?) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 353.291574803149615 231.8154330708660211 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 336.2876377952756002 Td
+(Unicode) Tj
+T* () Tj
+T* (Explanation: Unicode is a newer code, typically) Tj
+T* (using 32 bits per character, designed as a) Tj
+T* (universal coding standard to represent) Tj
+T* (text-based data in any ancient or modern) Tj
+T* (language, replacing ASCII.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 255.7837007874015569 28.3464566929133888 -74.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 215.7797637795275705 Td
+(6) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 255.7837007874015569 255.1181102362205024 -74.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 227.2797637795275705 Td
+([Easy - Short Answer]) Tj
+T* (What is the main case of a computer that houses its) Tj
+T* (processing hardware called?) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 255.7837007874015569 231.8154330708660211 -74.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 238.7797637795275705 Td
+(System unit) Tj
+T* () Tj
+T* (Explanation: The system unit is defined as the) Tj
+T* (main case of a computer that houses the) Tj
+T* (processing hardware.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 181.2758267716534988 28.3464566929133888 -86.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 135.5218897637795408 Td
+(7) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 181.2758267716534988 255.1181102362205024 -86.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 141.2718897637795408 Td
+([Medium - Short Answer]) Tj
+T* (Explain the relationship between a bit and a byte.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 181.2758267716534988 231.8154330708660211 -86.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 164.2718897637795408 Td
+(A bit is the smallest unit of data a binary) Tj
+T* (computer can recognize \(a single 1 or 0\), while a) Tj
+T* (byte is a group of 8 bits.) Tj
+T* () Tj
+T* (Explanation: The text states that a bit is the) Tj
+T* (smallest unit of data and a byte is equal to 8 bits.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 95.2679527559054549 28.3464566929133888 -51.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 66.7640157480312837 Td
+(8) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 95.2679527559054549 255.1181102362205024 -51.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 78.2640157480313974 Td
+([Medium - True/False]) Tj
+T* (EBCDIC is a coding system primarily developed by) Tj
+T* (IBM for use with personal computers.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 95.2679527559054549 231.8154330708660211 -51.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 78.2640157480313974 Td
+(False) Tj
+T* () Tj
+T* (Explanation: EBCDIC was developed by IBM) Tj
+ET
+0. G
+1.4173228346456694 w
+0. G
+1.4173228346456694 w
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+40. 28.3464566929134207 Td
+(Page 1 of 1) Tj
+ET
+0.78 G
+0. w
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 8734
+>>
+stream
+0. w
+0.78 G
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+40. 801.8899999999999864 28.3464566929133888 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+48.5039370078740077 784.8860629921259715 Td
+(#) Tj
+ET
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+68.3464566929133781 801.8899999999999864 255.1181102362205024 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+76.850393700787393 784.8860629921259715 Td
+(Question) Tj
+ET
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+323.4645669291339232 801.8899999999999864 231.8154330708660211 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+331.968503937007938 784.8860629921259715 Td
+(Correct Answer) Tj
+ET
+0. G
+1.4173228346456694 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 773.3821259842519567 28.3464566929133888 -40.0078740157480297 re
+B
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 773.3821259842519567 255.1181102362205024 -40.0078740157480297 re
+B
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 773.3821259842519567 231.8154330708660211 -40.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 756.3781889763779418 Td
+(primarily for mainframe use, not personal) Tj
+T* (computers.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 733.3742519685039269 28.3464566929133888 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 681.8703149606299121 Td
+(9) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 733.3742519685039269 255.1181102362205024 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 687.6203149606299121 Td
+([Medium - Multiple Choice]) Tj
+T* (Which prefix is used to express one million bytes?) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 733.3742519685039269 231.8154330708660211 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 716.3703149606299121 Td
+(Megabyte) Tj
+T* () Tj
+T* (Explanation: The text lists prefixes used for) Tj
+T* (larger quantities of bytes, including kilobyte \(KB\),) Tj
+T* (megabyte \(MB\), gigabyte \(GB\), and terabyte) Tj
+T* (\(TB\). A megabyte represents approximately one) Tj
+T* (million bytes.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 635.8663779527558972 28.3464566929133888 -120.5078740157480155 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 572.8624409448818824 Td
+(10) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 635.8663779527558972 255.1181102362205024 -120.5078740157480155 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 590.1124409448818824 Td
+([Medium - Short Answer]) Tj
+T* (How are today's programs, often written in other) Tj
+T* (programming languages, eventually understood by) Tj
+T* (the computer?) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 635.8663779527558972 231.8154330708660211 -120.5078740157480155 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 618.8624409448818824 Td
+(Today's programs still need to be translated into) Tj
+T* (machine language by language translators in) Tj
+T* (order to be understood by the computer.) Tj
+T* () Tj
+T* (Explanation: The text explains that most) Tj
+T* (programs are written in other programming) Tj
+T* (languages and language translators are used to) Tj
+T* (translate them into machine language for the) Tj
+T* (computer to understand.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 515.3585039370078675 28.3464566929133888 -86.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 469.6045669291339095 Td
+(11) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 515.3585039370078675 255.1181102362205024 -86.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 481.1045669291338527 Td
+([Medium - Short Answer]) Tj
+T* (Describe how audio data is prepared for storage and) Tj
+T* (processing by a computer.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 515.3585039370078675 231.8154330708660211 -86.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 498.3545669291338527 Td
+(Audio data must be in digital form in order to be) Tj
+T* (stored on or processed by a computer.) Tj
+T* () Tj
+T* (Explanation: The text states that audio data must) Tj
+T* (be in digital form to be stored on or processed by) Tj
+T* (a computer.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 429.3506299212598378 28.3464566929133888 -74.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 389.3466929133858798 Td
+(12) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 429.3506299212598378 255.1181102362205024 -74.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 400.8466929133858798 Td
+([Medium - True/False]) Tj
+T* (More bits used to represent a bitmapped image) Tj
+T* (typically result in fewer possible colors.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 429.3506299212598378 231.8154330708660211 -74.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 412.3466929133858798 Td
+(False) Tj
+T* () Tj
+T* (Explanation: The text indicates that 'More bits =) Tj
+T* (more colors' for bitmapped images, meaning) Tj
+T* (more bits allow for a wider range of colors.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 354.8427559055117513 28.3464566929133888 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 303.3388188976377933 Td
+(13) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 354.8427559055117513 255.1181102362205024 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 320.5888188976377933 Td
+([Medium - Short Answer]) Tj
+T* (What is the fundamental difference between the) Tj
+T* (decimal numbering system and the binary numbering) Tj
+T* (system in terms of symbols used?) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 354.8427559055117513 231.8154330708660211 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 337.8388188976377933 Td
+(The decimal numbering system uses 10 symbols) Tj
+T* (\(0-9\), while the binary numbering system uses) Tj
+T* (only two symbols \(1 and 0\).) Tj
+T* () Tj
+T* (Explanation: The text specifies that the decimal) Tj
+T* (system uses 10 symbols \(0-9\) and the binary) Tj
+T* (system uses only two symbols \(1 and 0\).) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 257.3348818897637216 28.3464566929133888 -155.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 177.0809448818897636 Td
+(14) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 257.3348818897637216 255.1181102362205024 -155.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 240.3309448818897636 Td
+([Medium - Multiple Choice]) Tj
+T* (What does ASCII stand for and with which type of) Tj
+T* (computers was it traditionally used?) Tj
+T* () Tj
+T* (A. American Standard Code for Information) Tj
+T* (Interchange, personal computers) Tj
+T* (B. Advanced System Code for Internet Integration,) Tj
+T* (servers) Tj
+T* (C. Apple Standard Computer Instruction Interface,) Tj
+T* (Apple computers) Tj
+T* (D. Analog Signal Conversion for Information Input,) Tj
+T* (mainframes) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 257.3348818897637216 231.8154330708660211 -155.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 211.5809448818897636 Td
+(American Standard Code for Information) Tj
+T* (Interchange, personal computers) Tj
+T* () Tj
+T* (Explanation: ASCII \(American Standard Code for) Tj
+T* (Information Interchange\) is described as the) Tj
+T* (coding system traditionally used with personal) Tj
+T* (computers.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 102.3270078740157629 28.3464566929133888 -51.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 73.8230708661416202 Td
+(15) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 102.3270078740157629 255.1181102362205024 -51.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 85.3230708661417339 Td
+([Medium - Short Answer]) Tj
+T* (List two categories of components, besides the CPU) Tj
+T* (and memory, that are commonly found inside the) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 102.3270078740157629 231.8154330708660211 -51.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 85.3230708661417339 Td
+(Two categories of components commonly found) Tj
+T* (inside the system unit include storage devices,) Tj
+T* (the power supply, cooling fans, and interfaces to) Tj
+ET
+0. G
+1.4173228346456694 w
+0. G
+1.4173228346456694 w
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+40. 28.3464566929134207 Td
+(Page 2 of 2) Tj
+ET
+0.78 G
+0. w
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 7270
+>>
+stream
+0. w
+0.78 G
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+40. 801.8899999999999864 28.3464566929133888 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+48.5039370078740077 784.8860629921259715 Td
+(#) Tj
+ET
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+68.3464566929133781 801.8899999999999864 255.1181102362205024 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+76.850393700787393 784.8860629921259715 Td
+(Question) Tj
+ET
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+323.4645669291339232 801.8899999999999864 231.8154330708660211 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+331.968503937007938 784.8860629921259715 Td
+(Correct Answer) Tj
+ET
+0. G
+1.4173228346456694 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 773.3821259842519567 28.3464566929133888 -97.5078740157480297 re
+B
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 773.3821259842519567 255.1181102362205024 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 721.8781889763779418 Td
+(system unit.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 773.3821259842519567 231.8154330708660211 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 756.3781889763779418 Td
+(connect to peripheral devices.) Tj
+T* () Tj
+T* (Explanation: The system unit 'Also contains) Tj
+T* (storage devices, the power supply, and cooling) Tj
+T* (fans' and 'Houses the CPU, memory, interfaces) Tj
+T* (to connect to peripheral devices \(printers, etc\),) Tj
+T* (and other components such as CD/DVD drives'.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 675.8742519685039269 28.3464566929133888 -120.5078740157480155 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 612.8703149606299121 Td
+(16) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 675.8742519685039269 255.1181102362205024 -120.5078740157480155 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 624.3703149606299121 Td
+([Medium - Short Answer]) Tj
+T* (Why is data often compressed when sent over the) Tj
+T* (Internet, especially for audio and video files?) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 675.8742519685039269 231.8154330708660211 -120.5078740157480155 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 658.8703149606299121 Td
+(Data, particularly audio and video, is often) Tj
+T* (compressed when sent over the Internet) Tj
+T* (because the amount of data can be substantial,) Tj
+T* (and compression helps manage this volume.) Tj
+T* () Tj
+T* (Explanation: The text notes that audio data is) Tj
+T* ('Often compressed when sent over the Internet') Tj
+T* (and for video data, 'Amount of data can be) Tj
+T* (substantial, but can be compressed'.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 555.3663779527558972 28.3464566929133888 -201.0078740157480013 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 452.1124409448819392 Td
+(17) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 555.3663779527558972 255.1181102362205024 -201.0078740157480013 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 475.1124409448819392 Td
+([Hard - Short Answer]) Tj
+T* (Analyze why digital computers are designed to) Tj
+T* (understand only two states \(0 and 1\) and how this) Tj
+T* (fundamental design choice impacts the need for) Tj
+T* (coding systems.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 555.3663779527558972 231.8154330708660211 -201.0078740157480013 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 538.3624409448818824 Td
+(Digital computers are designed to understand) Tj
+T* (only two states \(0 and 1\) because they operate) Tj
+T* (on electrical signals being either 'off' or 'on'. This) Tj
+T* (binary nature necessitates coding systems to) Tj
+T* (translate complex data, such as text, graphics,) Tj
+T* (audio, and program instructions, into these) Tj
+T* (simple 0s and 1s so the computer can process) Tj
+T* (and execute them.) Tj
+T* () Tj
+T* (Explanation: The text states that 'Digital) Tj
+T* (computers: Can only understand two states, off) Tj
+T* (and on \(0 and 1\)' and that 'Coding systems:) Tj
+T* (Used to represent data and programs in a) Tj
+T* (manner understood by the computer'. This) Tj
+T* (implies the two-state nature drives the need for) Tj
+T* (translation via coding systems.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 354.3585039370078675 28.3464566929133888 -212.5078740157480013 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 245.3545669291338527 Td
+(18) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 354.3585039370078675 255.1181102362205024 -212.5078740157480013 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 262.6045669291338527 Td
+([Hard - Short Answer]) Tj
+T* (Evaluate the primary advantage of Unicode over older) Tj
+T* (coding systems like ASCII, considering the global) Tj
+T* (nature of computing today.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 354.3585039370078675 231.8154330708660211 -212.5078740157480013 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 337.3545669291337958 Td
+(The primary advantage of Unicode over older) Tj
+T* (coding systems like ASCII is its universal design.) Tj
+T* (Unicode is designed to represent text-based) Tj
+T* (data written in any ancient or modern language,) Tj
+T* (whereas ASCII was traditionally used with) Tj
+T* (personal computers, primarily supporting the) Tj
+T* (English alphabet. This universality is crucial for) Tj
+T* (global computing as it allows for consistent) Tj
+T* (representation and display of diverse languages) Tj
+T* (worldwide.) Tj
+T* () Tj
+T* (Explanation: The text describes Unicode as a) Tj
+T* ('universal coding standard designed to represent) Tj
+T* (text-based data written in any ancient or modern) Tj
+T* (language' and notes it is 'Replacing ASCII as the) Tj
+T* (primary text-coding system', while ASCII was) Tj
+T* ('traditionally used with personal computers'.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 141.8506299212598663 28.3464566929133888 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 90.3466929133857093 Td
+(19) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 141.8506299212598663 255.1181102362205024 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 107.5966929133857093 Td
+([Hard - Short Answer]) Tj
+T* (Discuss the challenges associated with storing and) Tj
+T* (displaying video data on computers and how these) Tj
+T* (challenges are typically addressed.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 141.8506299212598663 231.8154330708660211 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 124.8466929133857093 Td
+(Storing and displaying video data presents) Tj
+T* (challenges because it is displayed using a) Tj
+T* (collection of frames, each containing a still) Tj
+T* (image, resulting in a substantial amount of data.) Tj
+T* (These challenges are typically addressed) Tj
+T* (through compression techniques, which reduce) Tj
+T* (the overall data size, making it more feasible to) Tj
+ET
+0. G
+1.4173228346456694 w
+0. G
+1.4173228346456694 w
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+40. 28.3464566929134207 Td
+(Page 3 of 3) Tj
+ET
+0.78 G
+0. w
+endstream
+endobj
+9 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 10 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 3384
+>>
+stream
+0. w
+0.78 G
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+40. 801.8899999999999864 28.3464566929133888 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+48.5039370078740077 784.8860629921259715 Td
+(#) Tj
+ET
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+68.3464566929133781 801.8899999999999864 255.1181102362205024 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+76.850393700787393 784.8860629921259715 Td
+(Question) Tj
+ET
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+323.4645669291339232 801.8899999999999864 231.8154330708660211 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+331.968503937007938 784.8860629921259715 Td
+(Correct Answer) Tj
+ET
+0. G
+1.4173228346456694 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 773.3821259842519567 28.3464566929133888 -109.0078740157480297 re
+B
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 773.3821259842519567 255.1181102362205024 -109.0078740157480297 re
+B
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 773.3821259842519567 231.8154330708660211 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 756.3781889763779418 Td
+(store, transmit, and display video efficiently.) Tj
+T* () Tj
+T* (Explanation: The text mentions that 'Video data:) Tj
+T* (Displayed using a collection of frames, each) Tj
+T* (frame contains a still image' and 'Amount of data) Tj
+T* (can be substantial, but can be compressed',) Tj
+T* (directly addressing the challenge and its) Tj
+T* (solution.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 664.3742519685039269 28.3464566929133888 -166.5078740157480013 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 578.3703149606299121 Td
+(20) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 664.3742519685039269 255.1181102362205024 -166.5078740157480013 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 647.3703149606299121 Td
+([Hard - Multiple Choice]) Tj
+T* (How does the concept of 'bit depth' relate to the) Tj
+T* (quality or detail of bitmapped images?) Tj
+T* () Tj
+T* (A. It determines the number of sound channels in an) Tj
+T* (audio file.) Tj
+T* (B. It refers to the speed at which an image can be) Tj
+T* (processed by the CPU.) Tj
+T* (C. It indicates the number of bits used to represent) Tj
+T* (each pixel, directly correlating to the number of) Tj
+T* (possible colors and thus image detail.) Tj
+T* (D. It measures the physical dimensions of the image) Tj
+T* (on a screen.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 664.3742519685039269 231.8154330708660211 -166.5078740157480013 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 635.8703149606299121 Td
+(It indicates the number of bits used to represent) Tj
+T* (each pixel, directly correlating to the number of) Tj
+T* (possible colors and thus image detail.) Tj
+T* () Tj
+T* (Explanation: The text explains for graphics that) Tj
+T* ('Bitmapped images: A variety of bit depths are) Tj
+T* (possible \(4, 8, 24 bits\)' and explicitly states 'More) Tj
+T* (bits = more colors', indicating a direct) Tj
+T* (relationship between bit depth and the range of) Tj
+T* (colors, which contributes to image quality and) Tj
+T* (detail.) Tj
+ET
+0. G
+1.4173228346456694 w
+0.78 G
+0. w
+0. G
+1.4173228346456694 w
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+40. 28.3464566929134207 Td
+(Page 4 of 4) Tj
+ET
+0. G
+1.4173228346456694 w
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R ]
+/Count 4
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+21 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+22 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+23 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+24 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 11 0 R
+/F2 12 0 R
+/F3 13 0 R
+/F4 14 0 R
+/F5 15 0 R
+/F6 16 0 R
+/F7 17 0 R
+/F8 18 0 R
+/F9 19 0 R
+/F10 20 0 R
+/F11 21 0 R
+/F12 22 0 R
+/F13 23 0 R
+/F14 24 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+25 0 obj
+<<
+/Producer (jsPDF 2.5.1)
+/CreationDate (D:20251126101920+02'00')
+>>
+endobj
+26 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 27
+0000000000 65535 f 
+0000028828 00000 n 
+0000030668 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000008871 00000 n 
+0000009008 00000 n 
+0000017794 00000 n 
+0000017931 00000 n 
+0000025253 00000 n 
+0000025391 00000 n 
+0000028903 00000 n 
+0000029029 00000 n 
+0000029160 00000 n 
+0000029294 00000 n 
+0000029432 00000 n 
+0000029556 00000 n 
+0000029685 00000 n 
+0000029817 00000 n 
+0000029953 00000 n 
+0000030081 00000 n 
+0000030208 00000 n 
+0000030337 00000 n 
+0000030470 00000 n 
+0000030572 00000 n 
+0000030921 00000 n 
+0000031007 00000 n 
+trailer
+<<
+/Size 27
+/Root 26 0 R
+/Info 25 0 R
+/ID [ <DDD977F17E0C030CE749E34CF25D0A07> <DDD977F17E0C030CE749E34CF25D0A07> ]
+>>
+startxref
+31111
+%%EOF

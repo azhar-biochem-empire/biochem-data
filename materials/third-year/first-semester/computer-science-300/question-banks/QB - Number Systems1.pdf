@@ -1,0 +1,1566 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 8029
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 22 Tf
+25.2999999999999972 TL
+0 g
+210.7377952755905994 785.1970866141732586 Td
+(Digital Electronics) Tj
+ET
+BT
+/F1 16 Tf
+18.3999999999999986 TL
+0 g
+125.1577952755905585 756.8506299212598378 Td
+(Topic: Number Systems Basics and Conversions) Tj
+ET
+1.4173228346456694 w
+56.6929133858267775 742.6774015748030706 m
+538.5826771653544256 742.6774015748030706 l
+S
+0. G
+1.4173228346456694 w
+0. G
+1.4173228346456694 w
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+40. 714.3309448818897636 28.3464566929133888 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+48.5039370078740077 697.3270078740157487 Td
+(#) Tj
+ET
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+68.3464566929133781 714.3309448818897636 255.1181102362205024 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+76.850393700787393 697.3270078740157487 Td
+(Question) Tj
+ET
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+323.4645669291339232 714.3309448818897636 231.8154330708660211 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+331.968503937007938 697.3270078740157487 Td
+(Correct Answer) Tj
+ET
+0. G
+1.4173228346456694 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 685.8230708661417339 28.3464566929133888 -132.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 617.069133858267719 Td
+(1) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 685.8230708661417339 255.1181102362205024 -132.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 628.569133858267719 Td
+([Easy - True/False]) Tj
+T* (The decimal system uses a base of 10 and employs) Tj
+T* (10 unique digits from 0 to 9.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 685.8230708661417339 231.8154330708660211 -132.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 668.819133858267719 Td
+(True) Tj
+T* () Tj
+T* (Explanation: The text states, 'The decimal) Tj
+T* (system, which is most common to us, has a) Tj
+T* (base of 10. The radix or base of a number) Tj
+T* (system determines the total number of different) Tj
+T* (symbols or digits used by that system. For) Tj
+T* (instance, in the decimal system, 10 unique) Tj
+T* (numbers or digits—i.e., the digits 0 through) Tj
+T* (9—are used.') Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 553.8151968503937042 28.3464566929133888 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 496.5612598425196893 Td
+(2) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 553.8151968503937042 255.1181102362205024 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 502.3112598425196893 Td
+([Easy - Short Answer]) Tj
+T* (What is the radix or base of a number system?) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 553.8151968503937042 231.8154330708660211 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 536.8112598425196893 Td
+(The radix or base of a number system) Tj
+T* (determines the total number of different symbols) Tj
+T* (or digits used by that system.) Tj
+T* () Tj
+T* (Explanation: According to the text, 'The radix or) Tj
+T* (base of a number system determines the total) Tj
+T* (number of different symbols or digits used by) Tj
+T* (that system.') Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 444.8073228346456744 28.3464566929133888 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 393.3033858267717164 Td
+(3) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 444.8073228346456744 255.1181102362205024 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 427.8033858267717164 Td
+([Easy - Multiple Choice]) Tj
+T* (Which number system uses only the digits 0 and 1?) Tj
+T* () Tj
+T* (A. Decimal system) Tj
+T* (B. Octal system) Tj
+T* (C. Binary system) Tj
+T* (D. Hexadecimal system) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 444.8073228346456744 231.8154330708660211 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 416.3033858267717164 Td
+(Binary system) Tj
+T* () Tj
+T* (Explanation: The text explains, 'The binary) Tj
+T* (system uses the number 2 as the base. The only) Tj
+T* (allowable digits are 0 and 1.') Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 347.2994488188976447 28.3464566929133888 -74.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 307.2955118110236299 Td
+(4) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 347.2994488188976447 255.1181102362205024 -74.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 318.7955118110236299 Td
+([Easy - True/False]) Tj
+T* (In the decimal system, the position weights are) Tj
+T* (powers of 2.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 347.2994488188976447 231.8154330708660211 -74.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 330.2955118110236867 Td
+(False) Tj
+T* () Tj
+T* (Explanation: The text states, 'For the decimal) Tj
+T* (system then, the position weights are 1, 10, 100,) Tj
+T* (1000, and so on,' which are powers of 10, not 2.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 272.791574803149615 28.3464566929133888 -63.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 238.5376377952757139 Td
+(5) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 272.791574803149615 255.1181102362205024 -63.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 244.2876377952756002 Td
+([Easy - Short Answer]) Tj
+T* (What is a 'bit' in the context of binary numbers?) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 272.791574803149615 231.8154330708660211 -63.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 255.7876377952756002 Td
+(Each digit of a binary number is known as a bit.) Tj
+T* () Tj
+T* (Explanation: The text defines it as, 'Each digit of) Tj
+T* (a binary number is known as a bit.') Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 209.7837007874015285 28.3464566929133888 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 158.2797637795275705 Td
+(6) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 209.7837007874015285 255.1181102362205024 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 192.7797637795275705 Td
+([Easy - Multiple Choice]) Tj
+T* (What is the base of the octal numbering system?) Tj
+T* () Tj
+T* (A. 2) Tj
+T* (B. 8) Tj
+T* (C. 10) Tj
+T* (D. 16) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 209.7837007874015285 231.8154330708660211 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 187.0297637795274568 Td
+(8) Tj
+T* () Tj
+T* (Explanation: The text states, 'The octal) Tj
+T* (numbering system, a base 8 system, is used) Tj
+T* (because 8 data bits make up a byte of) Tj
+T* (information that can be addressed.') Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 112.2758267716534846 28.3464566929133888 -63.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 78.0218897637794271 Td
+(7) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 112.2758267716534846 255.1181102362205024 -63.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 89.5218897637794271 Td
+([Medium - Short Answer]) Tj
+T* (Explain why the binary system is easily applied to) Tj
+T* (computer systems.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 112.2758267716534846 231.8154330708660211 -63.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 95.2718897637794271 Td
+(With digital circuits, it is easy to distinguish) Tj
+T* (between two voltage levels \(e.g., +5 V and 0 V\),) Tj
+T* (which can be related to the binary digits 1 and 0.) Tj
+T* (This makes the binary system suitable for) Tj
+ET
+0. G
+1.4173228346456694 w
+0. G
+1.4173228346456694 w
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+40. 28.3464566929134207 Td
+(Page 1 of 1) Tj
+ET
+0.78 G
+0. w
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 7546
+>>
+stream
+0. w
+0.78 G
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+40. 801.8899999999999864 28.3464566929133888 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+48.5039370078740077 784.8860629921259715 Td
+(#) Tj
+ET
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+68.3464566929133781 801.8899999999999864 255.1181102362205024 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+76.850393700787393 784.8860629921259715 Td
+(Question) Tj
+ET
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+323.4645669291339232 801.8899999999999864 231.8154330708660211 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+331.968503937007938 784.8860629921259715 Td
+(Correct Answer) Tj
+ET
+0. G
+1.4173228346456694 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 773.3821259842519567 28.3464566929133888 -109.0078740157480297 re
+B
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 773.3821259842519567 255.1181102362205024 -109.0078740157480297 re
+B
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 773.3821259842519567 231.8154330708660211 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 756.3781889763779418 Td
+(computer applications.) Tj
+T* () Tj
+T* (Explanation: The text mentions, 'With digital) Tj
+T* (circuits it is easy to distinguish between two) Tj
+T* (voltage levels \(i.e., +5 V and 0 V\), which can be) Tj
+T* (related to the binary digits 1 and 0... Therefore,) Tj
+T* (the binary system can be applied quite easily to) Tj
+T* (computer systems.') Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 664.3742519685039269 28.3464566929133888 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 607.1203149606299121 Td
+(8) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 664.3742519685039269 255.1181102362205024 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 647.3703149606299121 Td
+([Medium - Multiple Choice]) Tj
+T* (What is the decimal equivalent of the binary number) Tj
+T* (100?) Tj
+T* () Tj
+T* (A. 2) Tj
+T* (B. 3) Tj
+T* (C. 4) Tj
+T* (D. 5) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 664.3742519685039269 231.8154330708660211 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 630.1203149606299121 Td
+(4) Tj
+T* () Tj
+T* (Explanation: The binary number 100 has position) Tj
+T* (weights 2^2, 2^1, 2^0. So, \(1 * 2^2\) + \(0 * 2^1\) +) Tj
+T* (\(0 * 2^0\) = 4 + 0 + 0 = 4.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 555.3663779527558972 28.3464566929133888 -86.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 509.6124409448818824 Td
+(9) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 555.3663779527558972 255.1181102362205024 -86.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 515.3624409448818824 Td
+([Medium - True/False]) Tj
+T* (A byte is defined as a group of 16 bits.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 555.3663779527558972 231.8154330708660211 -86.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 538.3624409448818824 Td
+(False) Tj
+T* () Tj
+T* (Explanation: The text states, 'A group of 8 bits is) Tj
+T* (a byte, and a group of 2 or more bytes is a) Tj
+T* (word.' A 16-bit word is made up of 2 bytes, not a) Tj
+T* (single byte being 16 bits.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 469.3585039370078675 28.3464566929133888 -132.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 400.6045669291338527 Td
+(10) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 469.3585039370078675 255.1181102362205024 -132.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 412.1045669291338527 Td
+([Medium - Short Answer]) Tj
+T* (What is the function of the Most Significant Bit \(MSB\)) Tj
+T* (and Least Significant Bit \(LSB\)?) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 469.3585039370078675 231.8154330708660211 -132.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 452.3545669291338527 Td
+(The Least Significant Bit \(LSB\) is the digit that) Tj
+T* (represents the smallest value, while the Most) Tj
+T* (Significant Bit \(MSB\) is the digit that represents) Tj
+T* (the largest value within a binary number or word.) Tj
+T* () Tj
+T* (Explanation: The text defines them as: 'The least) Tj
+T* (significant bit \(LSB\) is the digit that represents) Tj
+T* (the smallest value, and the most significant bit) Tj
+T* (\(MSB\) is the digit that represents the largest) Tj
+T* (value.') Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 337.3506299212598378 28.3464566929133888 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 280.0966929133859367 Td
+(11) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 337.3506299212598378 255.1181102362205024 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 320.3466929133859367 Td
+([Medium - Multiple Choice]) Tj
+T* (Which system uses letters A through F to represent) Tj
+T* (decimal numbers 10 through 15?) Tj
+T* () Tj
+T* (A. Decimal system) Tj
+T* (B. Binary system) Tj
+T* (C. Octal system) Tj
+T* (D. Hexadecimal system) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 337.3506299212598378 231.8154330708660211 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 303.0966929133859367 Td
+(Hexadecimal system) Tj
+T* () Tj
+T* (Explanation: The text states, 'The hexadecimal) Tj
+T* (system is a base 16 system, with A to F used to) Tj
+T* (represent decimal numbers 10 to 15.') Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 228.3427559055118365 28.3464566929133888 -86.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 182.588818897637907 Td
+(12) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 228.3427559055118365 255.1181102362205024 -86.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 188.338818897637907 Td
+([Medium - Short Answer]) Tj
+T* (Perform the binary addition: 1 + 1.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 228.3427559055118365 231.8154330708660211 -86.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 211.3388188976377933 Td
+(10 \(binary\)) Tj
+T* () Tj
+T* (Explanation: The text explains, 'In binary, a 2 is) Tj
+T* (written 10. Therefore, in binary, 1 + 1 = 0, with a) Tj
+T* (carry of 1 to the next most significant place) Tj
+T* (value.') Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 142.3348818897637784 28.3464566929133888 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 90.8309448818896499 Td
+(13) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 142.3348818897637784 255.1181102362205024 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 125.3309448818897636 Td
+([Medium - Multiple Choice]) Tj
+T* (What is the decimal equivalent of the octal number) Tj
+T* (36?) Tj
+T* () Tj
+T* (A. 18) Tj
+T* (B. 24) Tj
+T* (C. 30) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 142.3348818897637784 231.8154330708660211 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 108.0809448818896499 Td
+(30) Tj
+T* () Tj
+T* (Explanation: To convert octal 36 to decimal: \(3 *) Tj
+T* (8^1\) + \(6 * 8^0\) = \(3 * 8\) + \(6 * 1\) = 24 + 6 = 30.) Tj
+ET
+0. G
+1.4173228346456694 w
+0. G
+1.4173228346456694 w
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+40. 28.3464566929134207 Td
+(Page 2 of 2) Tj
+ET
+0.78 G
+0. w
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 7167
+>>
+stream
+0. w
+0.78 G
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+40. 801.8899999999999864 28.3464566929133888 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+48.5039370078740077 784.8860629921259715 Td
+(#) Tj
+ET
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+68.3464566929133781 801.8899999999999864 255.1181102362205024 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+76.850393700787393 784.8860629921259715 Td
+(Question) Tj
+ET
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+323.4645669291339232 801.8899999999999864 231.8154330708660211 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+331.968503937007938 784.8860629921259715 Td
+(Correct Answer) Tj
+ET
+0. G
+1.4173228346456694 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 773.3821259842519567 28.3464566929133888 -28.5078740157480333 re
+B
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 773.3821259842519567 255.1181102362205024 -28.5078740157480333 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 756.3781889763779418 Td
+(D. 36) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 773.3821259842519567 231.8154330708660211 -28.5078740157480333 re
+B
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 744.8742519685040406 28.3464566929133888 -86.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 699.1203149606299121 Td
+(14) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 744.8742519685040406 255.1181102362205024 -86.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 710.6203149606299121 Td
+([Medium - True/False]) Tj
+T* (Converting a decimal number to its binary equivalent) Tj
+T* (involves a series of divisions by 10.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 744.8742519685040406 231.8154330708660211 -86.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 727.8703149606299121 Td
+(False) Tj
+T* () Tj
+T* (Explanation: The text explicitly states, 'To) Tj
+T* (convert a decimal number to its binary) Tj
+T* (equivalent, we must perform a series of divisions) Tj
+T* (by 2.') Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 658.8663779527558972 28.3464566929133888 -143.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 584.3624409448818824 Td
+(15) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 658.8663779527558972 255.1181102362205024 -143.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 590.1124409448818824 Td
+([Medium - Short Answer]) Tj
+T* (What is a 'word' in processor-memory elements?) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 658.8663779527558972 231.8154330708660211 -143.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 641.8624409448818824 Td
+(In processor-memory elements, locations or) Tj
+T* (registers are referred to as words. Each word is) Tj
+T* (capable of storing data in the form of binary) Tj
+T* (digits or bits, and typically consists of 2 or more) Tj
+T* (bytes.) Tj
+T* () Tj
+T* (Explanation: The text states, 'These locations, or) Tj
+T* (registers, are referred to as words. Each word is) Tj
+T* (capable of storing data in the form of binary) Tj
+T* (digits, or bits... a group of 2 or more bytes is a) Tj
+T* (word.') Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 515.3585039370078675 28.3464566929133888 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 463.8545669291339095 Td
+(16) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 515.3585039370078675 255.1181102362205024 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 475.3545669291339095 Td
+([Medium - Multiple Choice]) Tj
+T* (What is the purpose of the 2's complement in) Tj
+T* (computer systems?) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 515.3585039370078675 231.8154330708660211 -97.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 498.3545669291339095 Td
+(To store negative numbers) Tj
+T* () Tj
+T* (Explanation: The text states, 'The computer) Tj
+T* (knows that a number retrieved from memory is a) Tj
+T* (negative number if the MSB is 1. Whenever a) Tj
+T* (negative number is entered from a keyboard, the) Tj
+T* (computer stores it as a 2’s complement.') Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 417.8506299212598378 28.3464566929133888 -247.0078740157480013 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 291.5966929133859367 Td
+(17) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 417.8506299212598378 255.1181102362205024 -247.0078740157480013 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 308.846692913385823 Td
+([Hard - Short Answer]) Tj
+T* (Explain why octal and hexadecimal numbering) Tj
+T* (systems are useful when working with large binary) Tj
+T* (numbers in computer systems.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 417.8506299212598378 231.8154330708660211 -247.0078740157480013 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 400.8466929133858798 Td
+(Octal and hexadecimal numbering systems are) Tj
+T* (used because they provide a more compact way) Tj
+T* (to represent large binary numbers, which can be) Tj
+T* (cumbersome to read or write. Octal uses one) Tj
+T* (digit for every three binary digits, and) Tj
+T* (hexadecimal uses one digit for every four binary) Tj
+T* (digits, allowing the status of many binary bits to) Tj
+T* (be represented in a smaller space.) Tj
+T* () Tj
+T* (Explanation: The text explains, 'To express the) Tj
+T* (number in the binary system requires many) Tj
+T* (more digits than in the decimal system. Too) Tj
+T* (many binary digits can become cumbersome to) Tj
+T* (read or write. To solve this problem, other related) Tj
+T* (numbering systems are used.' It further notes,) Tj
+T* ('Octal is a convenient means of handling large) Tj
+T* (binary numbers' and 'The hexadecimal) Tj
+T* (numbering system allows the status of a large) Tj
+T* (number of binary bits to be represented in a) Tj
+T* (small space.') Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 170.8427559055118934 28.3464566929133888 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 113.5888188976377933 Td
+(18) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 170.8427559055118934 255.1181102362205024 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 153.8388188976377933 Td
+([Hard - Multiple Choice]) Tj
+T* (Convert the hexadecimal number '5A' to its decimal) Tj
+T* (equivalent.) Tj
+T* () Tj
+T* (A. 50) Tj
+T* (B. 85) Tj
+T* (C. 90) Tj
+T* (D. 100) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 170.8427559055118934 231.8154330708660211 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 136.588818897637907 Td
+(90) Tj
+T* () Tj
+T* (Explanation: To convert '5A' hex to decimal: \(5 *) Tj
+T* (16^1\) + \(A * 16^0\). Since A represents 10 in) Tj
+T* (decimal, this is \(5 * 16\) + \(10 * 1\) = 80 + 10 = 90.) Tj
+ET
+0. G
+1.4173228346456694 w
+0. G
+1.4173228346456694 w
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+40. 28.3464566929134207 Td
+(Page 3 of 3) Tj
+ET
+0.78 G
+0. w
+endstream
+endobj
+9 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 10 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 3566
+>>
+stream
+0. w
+0.78 G
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+40. 801.8899999999999864 28.3464566929133888 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+48.5039370078740077 784.8860629921259715 Td
+(#) Tj
+ET
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+68.3464566929133781 801.8899999999999864 255.1181102362205024 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+76.850393700787393 784.8860629921259715 Td
+(Question) Tj
+ET
+0.12 0.16 0.23 rg
+0.78 G
+0. w
+0.12 0.16 0.23 rg
+323.4645669291339232 801.8899999999999864 231.8154330708660211 -28.5078740157480333 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+0.055 0.647 0.914 rg
+331.968503937007938 784.8860629921259715 Td
+(Correct Answer) Tj
+ET
+0. G
+1.4173228346456694 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 773.3821259842519567 28.3464566929133888 -235.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 652.8781889763779418 Td
+(19) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 773.3821259842519567 255.1181102362205024 -235.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 664.3781889763779418 Td
+([Hard - Short Answer]) Tj
+T* (Describe the process of converting a decimal number) Tj
+T* (to its binary equivalent.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 773.3821259842519567 231.8154330708660211 -235.5078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 756.3781889763779418 Td
+(To convert a decimal number to binary, one must) Tj
+T* (perform a series of divisions by 2. The remainder) Tj
+T* (of each division \(either 0 or 1\) is recorded,) Tj
+T* (starting from the Least Significant Bit \(LSB\). The) Tj
+T* (process continues with the quotient of the) Tj
+T* (division until the result of successive divisions is) Tj
+T* (reduced to 0. The binary number is then formed) Tj
+T* (by reading the remainders from bottom to top) Tj
+T* (\(last remainder to first\).) Tj
+T* () Tj
+T* (Explanation: The text describes this process: 'To) Tj
+T* (convert a decimal number to its binary) Tj
+T* (equivalent, we must perform a series of divisions) Tj
+T* (by 2. If there is a remainder, it is placed in the) Tj
+T* (LSB of the binary number. If there is no) Tj
+T* (remainder, a 0 is placed in the LSB. The result of) Tj
+T* (the division is brought down and the process is) Tj
+T* (repeated until the result of successive divisions) Tj
+T* (has been reduced to 0.') Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+40. 537.8742519685039269 28.3464566929133888 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+48.5039370078740077 480.6203149606299121 Td
+(20) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+68.3464566929133781 537.8742519685039269 255.1181102362205024 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+76.850393700787393 520.8703149606299121 Td
+([Hard - Multiple Choice]) Tj
+T* (What is the result of multiplying the binary numbers) Tj
+T* (110 by 10?) Tj
+T* () Tj
+T* (A. 100) Tj
+T* (B. 1010) Tj
+T* (C. 1100) Tj
+T* (D. 1110) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+323.4645669291339232 537.8742519685039269 231.8154330708660211 -109.0078740157480297 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+331.968503937007938 503.6203149606299689 Td
+(1100) Tj
+T* () Tj
+T* (Explanation: As per the example in the text for) Tj
+T* (binary multiplication: 110 * 10 = 000 \(110 * 0\) +) Tj
+T* (1100 \(110 * 1 shifted left\) = 1100.) Tj
+ET
+0. G
+1.4173228346456694 w
+0.78 G
+0. w
+0. G
+1.4173228346456694 w
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+40. 28.3464566929134207 Td
+(Page 4 of 4) Tj
+ET
+0. G
+1.4173228346456694 w
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R ]
+/Count 4
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+21 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+22 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+23 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+24 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 11 0 R
+/F2 12 0 R
+/F3 13 0 R
+/F4 14 0 R
+/F5 15 0 R
+/F6 16 0 R
+/F7 17 0 R
+/F8 18 0 R
+/F9 19 0 R
+/F10 20 0 R
+/F11 21 0 R
+/F12 22 0 R
+/F13 23 0 R
+/F14 24 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+25 0 obj
+<<
+/Producer (jsPDF 2.5.1)
+/CreationDate (D:20251126110524+02'00')
+>>
+endobj
+26 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 27
+0000000000 65535 f 
+0000027081 00000 n 
+0000028921 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000008233 00000 n 
+0000008370 00000 n 
+0000015968 00000 n 
+0000016105 00000 n 
+0000023324 00000 n 
+0000023462 00000 n 
+0000027156 00000 n 
+0000027282 00000 n 
+0000027413 00000 n 
+0000027547 00000 n 
+0000027685 00000 n 
+0000027809 00000 n 
+0000027938 00000 n 
+0000028070 00000 n 
+0000028206 00000 n 
+0000028334 00000 n 
+0000028461 00000 n 
+0000028590 00000 n 
+0000028723 00000 n 
+0000028825 00000 n 
+0000029174 00000 n 
+0000029260 00000 n 
+trailer
+<<
+/Size 27
+/Root 26 0 R
+/Info 25 0 R
+/ID [ <3A780BC167496F798B428C96682DB90B> <3A780BC167496F798B428C96682DB90B> ]
+>>
+startxref
+29364
+%%EOF
