@@ -2,23 +2,23 @@
    HTML is network-first so a deploy shows up immediately; assets are cached.
    Bump CACHE on every push: the new worker activates, claims the pages and
    deletes every cache that is not the current one. */
-var CACHE = 'biochem-data-v11';
+var CACHE = 'biochem-data-v12';
 
 var SHELL = [
   './index.html',
-  './manifest.json?v=2',
-  './favicon.png?v=2',
-  './assets/site.css?v=2',
-  './assets/search.js?v=2',
-  './assets/search-index.json?v=2',
-  './assets/img/crest-mark.png?v=2',
-  './assets/img/crest-hero.webp?v=2',
-  './assets/img/crest-splash.webp?v=2',
-  './assets/img/crest-watermark.webp?v=2',
-  './assets/icons/icon-192.png?v=2',
-  './assets/icons/icon-512.png?v=2',
-  './assets/icons/icon-maskable-512.png?v=2',
-  './assets/icons/apple-touch-icon.png?v=2'
+  './manifest.json?v=3',
+  './favicon.png?v=3',
+  './assets/site.css?v=3',
+  './assets/search.js?v=3',
+  './assets/search-index.json?v=3',
+  './assets/img/crest-mark.png?v=3',
+  './assets/img/crest-hero.webp?v=3',
+  './assets/img/crest-splash.webp?v=3',
+  './assets/img/crest-watermark.webp?v=3',
+  './assets/icons/icon-192.png?v=3',
+  './assets/icons/icon-512.png?v=3',
+  './assets/icons/icon-maskable-512.png?v=3',
+  './assets/icons/apple-touch-icon.png?v=3'
 ];
 
 var FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
