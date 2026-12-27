@@ -8,6 +8,9 @@
 <meta name="googlebot" content="noindex,nofollow,noarchive,noimageindex">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#04060a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2304060a'/%3E%3Cpath d='M8 12l8-4 8 4-8 4-8-4zm0 5l8 4 8-4' fill='none' stroke='%23c9a227' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
 :root{
@@ -32,11 +35,29 @@ header{text-align:center;padding:8px 4px 20px}
 h1{margin:0;font-size:1.6rem;line-height:1.22;font-weight:600;color:#fff;letter-spacing:-.01em;
    background:linear-gradient(180deg,#fbf3d6,#e3c987 70%,#b98f1f);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .sub{margin:8px 0 0;font-size:.88rem;color:var(--dim)}
-.byline{display:flex;align-items:center;justify-content:center;gap:11px;margin:14px 0 0;
-  font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
-.byline::before,.byline::after{content:"";display:block;width:34px;height:1px;
-  background:linear-gradient(90deg,transparent,var(--gold-2));opacity:.75}
-.byline::after{background:linear-gradient(90deg,var(--gold-2),transparent)}
+.imperial{display:flex;align-items:center;justify-content:center;gap:9px;margin:18px 0 0;position:relative;isolation:isolate}
+.imperial::before{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:min(86%,330px);height:38px;border-radius:50%;z-index:-1;
+  background:radial-gradient(ellipse at 50% 50%,rgba(201,162,39,.16),rgba(169,193,222,.07) 48%,transparent 72%);
+  filter:blur(7px)}
+.imp-rule{flex:0 1 38px;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(201,162,39,.5))}
+.imp-rule:last-of-type{background:linear-gradient(90deg,rgba(201,162,39,.5),transparent)}
+.imp-orn{font-size:.46rem;line-height:1;color:var(--gold-2);opacity:.7}
+.imp-title{
+  margin:0;font-family:"Cinzel","Trajan Pro",Georgia,"Times New Roman",serif;font-weight:600;
+  font-size:clamp(.78rem,3.5vw,.96rem);letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;
+  background:linear-gradient(100deg,#a8801a 0%,#fbf3d6 18%,#e3c987 34%,#fbf3d6 50%,
+             #c9a227 66%,#f2e0a8 82%,#a8801a 100%);
+  background-size:190% 100%;background-position:50% 50%;
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 0 6px rgba(201,162,39,.38)) drop-shadow(0 0 16px rgba(169,193,222,.15));
+  animation:sheen 9s ease-in-out infinite;
+}
+@keyframes sheen{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@media (prefers-reduced-motion:reduce){.imp-title{animation:none}}
+@media (max-width:344px){.imp-rule{display:none}.imp-title{letter-spacing:.14em}}
 .note{margin:16px auto 0;max-width:54ch;font-size:.85rem;color:#b9c2d0;text-align:left;
   border:1px solid var(--line);border-radius:14px;padding:11px 14px;background:var(--card)}
 .count{margin:10px 0 0;font-size:.75rem;letter-spacing:.05em;color:#7f8ea6}
@@ -76,7 +97,13 @@ footer b{color:#94a2b8;font-weight:600}
   <p class="eyebrow">Biochemistry 361</p>
   <h1>Analytical Biochemistry</h1>
   <p class="sub">Third Year &middot; First Semester</p>
-  <p class="byline"><span>The Legendary Emperor</span></p>
+  <div class="imperial">
+    <span class="imp-rule" aria-hidden="true"></span>
+    <span class="imp-orn" aria-hidden="true">&#9670;</span>
+    <p class="imp-title">The Legendary Emperor</p>
+    <span class="imp-orn" aria-hidden="true">&#9670;</span>
+    <span class="imp-rule" aria-hidden="true"></span>
+  </div>
   <p class="note">Every file for the course: lectures, books, question banks and past exams. Tap any file and it downloads straight away, with no Drive and no permission request.</p>
   <p class="count">23 files<span class="sep">·</span>69.2 MB</p>
 </header>
