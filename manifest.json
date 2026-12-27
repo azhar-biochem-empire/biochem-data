@@ -1,14 +1,18 @@
 {
+  "id": "./",
   "name": "BioChem Data - Al-Azhar Biochemistry",
   "short_name": "BioChem Data",
   "description": "Every year of the Biochemistry curriculum at Al-Azhar University: lectures, books, question banks, summaries and past exams.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
   "orientation": "portrait-primary",
   "background_color": "#04060a",
   "theme_color": "#04060a",
   "lang": "en",
+  "dir": "ltr",
+  "prefer_related_applications": false,
   "categories": [
     "education"
   ],
@@ -31,5 +35,10 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "shortcuts": [
+    { "name": "Second Year", "short_name": "Year 2", "url": "./pages/second-year.html" },
+    { "name": "Third Year", "short_name": "Year 3", "url": "./pages/third-year.html" },
+    { "name": "Fourth Year", "short_name": "Year 4", "url": "./pages/fourth-year.html" }
   ]
 }
