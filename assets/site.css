@@ -842,17 +842,31 @@ a,button,summary{-webkit-tap-highlight-color:rgba(201,162,39,.16)}
 
 /* ---- crest artwork (brand files only) ---- */
 .brand-mark{overflow:visible}
-.brand-mark .crest-mark{width:34px;height:34px;display:block}
+.brand-mark .crest-mark{width:80%;height:auto;display:block}
 .hero{position:relative}
 .hero-crest{position:absolute;right:0;top:-1.5vw;opacity:1;color:inherit;filter:none;z-index:0}
 .hero > *:not(.hero-crest){position:relative;z-index:1}
 .crest-hero{width:min(28vw,340px);height:auto;display:block;
   filter:drop-shadow(0 26px 60px rgba(201,162,39,.28)) drop-shadow(0 2px 10px rgba(0,0,0,.55));}
 .crest-hero-m{display:none}
-.crest-foot{width:44px;height:44px;display:block}
+.crest-foot{width:78%;height:auto;display:block}
 @media (max-width:720px){
   .hero-crest{position:static;display:block;margin:0 auto 18px;opacity:1;right:auto;top:auto}
   .crest-hero{display:none}
   .crest-hero-m{display:block;width:200px;height:auto;margin:0 auto;
     filter:drop-shadow(0 18px 44px rgba(201,162,39,.26));}
+}
+
+/* --- faint crest watermark behind the page ------------------------------- */
+.page-watermark{
+  position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:url("img/crest-watermark.webp");
+  background-repeat:no-repeat;
+  background-position:center 46%;
+  background-size:min(104vw,1040px) auto;
+  opacity:.015;
+  filter:blur(3px);
+}
+@media (max-width:720px){
+  .page-watermark{background-position:center 30%;background-size:130vw auto;opacity:.014;filter:blur(3px)}
 }
