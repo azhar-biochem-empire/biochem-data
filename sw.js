@@ -2,7 +2,7 @@
    HTML is network-first so a deploy shows up immediately; assets are cached.
    Bump CACHE on every push: the new worker activates, claims the pages and
    deletes every cache that is not the current one. */
-var CACHE = 'biochem-data-v12';
+var CACHE = 'biochem-data-v13';
 
 var SHELL = [
   './index.html',
